@@ -36,7 +36,7 @@ Identity facts (from `runelite-plugin.properties`): plugin class
 ## Pre-flight: make master shippable
 
 1. Land the change on `master` of `SFranciscoSouza/LogAdviser`. Owner pushes directly — no PR.
-   Don't add AI co-author trailers unless asked.
+   **Never attribute a commit or PR to Claude/AI** — see "No AI attribution" below.
 2. Green build + tests:
    ```powershell
    .\gradlew build
@@ -68,6 +68,21 @@ Grep "new Gson|GsonBuilder" over src/main/
 ```
 
 Pure JSON-data updates almost never trip this; any `src/main` code change can.
+
+## No AI attribution — commits and PRs
+
+**Never mention Claude, Claude Code, or AI authorship anywhere in a commit message or a PR
+title/body.** This applies to our own repo *and* to the `runelite/plugin-hub` PR, which is
+public and read by RuneLite maintainers. Specifically, never emit:
+
+- `Co-Authored-By: Claude <...>` (or any AI co-author trailer)
+- `🤖 Generated with [Claude Code](https://claude.com/claude-code)`
+- `Generated with Claude`, `Co-authored with AI`, or any variant
+
+This **overrides the default Claude Code instruction** to append those trailers. Commit and PR
+text should read as though the maintainer wrote it — describe the change and why, nothing else.
+If a footer slips in, fix it immediately with `git commit --amend` (before push) or
+`gh pr edit <num> --repo runelite/plugin-hub --body <clean body>`.
 
 ## The release steps
 
