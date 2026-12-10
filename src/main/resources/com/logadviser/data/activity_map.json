@@ -62,7 +62,7 @@
   {
     "activityIndex": 1,
     "itemId": 13277,
-    "itemName": "Jar of miasma",
+    "itemName": "Jar of Miasma",
     "slotDifficulty": 6,
     "requiresPrevious": false,
     "exact": false,
@@ -112,7 +112,7 @@
   {
     "activityIndex": 2,
     "itemId": 22746,
-    "itemName": "Ikkle hydra",
+    "itemName": "Ikkle Hydra",
     "slotDifficulty": 7,
     "requiresPrevious": false,
     "exact": false,
@@ -202,7 +202,7 @@
   {
     "activityIndex": 2,
     "itemId": 23064,
-    "itemName": "Jar of chemicals",
+    "itemName": "Jar of Chemicals",
     "slotDifficulty": 7,
     "requiresPrevious": false,
     "exact": false,
@@ -272,7 +272,7 @@
   {
     "activityIndex": 3,
     "itemId": 29892,
-    "itemName": "Pendant of ates (inert)",
+    "itemName": "Pendant of Ates (inert)",
     "slotDifficulty": 4,
     "requiresPrevious": false,
     "exact": false,
@@ -362,7 +362,7 @@
   {
     "activityIndex": 4,
     "itemId": 29786,
-    "itemName": "Jar of venom",
+    "itemName": "Jar of Venom",
     "slotDifficulty": 7,
     "requiresPrevious": false,
     "exact": false,
@@ -822,7 +822,7 @@
   {
     "activityIndex": 7,
     "itemId": 27667,
-    "itemName": "Claws of callisto",
+    "itemName": "Claws of Callisto",
     "slotDifficulty": 5,
     "requiresPrevious": false,
     "exact": false,
@@ -902,7 +902,7 @@
   {
     "activityIndex": 8,
     "itemId": 13245,
-    "itemName": "Jar of souls",
+    "itemName": "Jar of Souls",
     "slotDifficulty": 7,
     "requiresPrevious": false,
     "exact": false,
@@ -1052,7 +1052,7 @@
   {
     "activityIndex": 11,
     "itemId": 12651,
-    "itemName": "Pet zilyana",
+    "itemName": "Pet Zilyana",
     "slotDifficulty": 7,
     "requiresPrevious": false,
     "exact": false,
@@ -1212,7 +1212,7 @@
   {
     "activityIndex": 12,
     "itemId": 25521,
-    "itemName": "Jar of spirits",
+    "itemName": "Jar of Spirits",
     "slotDifficulty": 6,
     "requiresPrevious": false,
     "exact": false,
@@ -1292,7 +1292,7 @@
   {
     "activityIndex": 14,
     "itemId": 12644,
-    "itemName": "Pet dagannoth prime",
+    "itemName": "Pet Dagannoth Prime",
     "slotDifficulty": 7,
     "requiresPrevious": false,
     "exact": false,
@@ -1302,7 +1302,7 @@
   {
     "activityIndex": 14,
     "itemId": 12643,
-    "itemName": "Pet dagannoth supreme",
+    "itemName": "Pet Dagannoth Supreme",
     "slotDifficulty": 7,
     "requiresPrevious": false,
     "exact": false,
@@ -1312,7 +1312,7 @@
   {
     "activityIndex": 14,
     "itemId": 12645,
-    "itemName": "Pet dagannoth rex",
+    "itemName": "Pet Dagannoth Rex",
     "slotDifficulty": 7,
     "requiresPrevious": false,
     "exact": false,
@@ -1457,7 +1457,7 @@
     "requiresPrevious": false,
     "exact": false,
     "independent": false,
-    "dropRateAttempts": 81.0
+    "dropRateAttempts": 49.0
   },
   {
     "activityIndex": 16,
@@ -1467,17 +1467,17 @@
     "requiresPrevious": false,
     "exact": false,
     "independent": false,
-    "dropRateAttempts": 100.0
+    "dropRateAttempts": 73.0
   },
   {
     "activityIndex": 16,
     "itemId": 31115,
-    "itemName": "Eye of ayak (uncharged)",
+    "itemName": "Eye of Ayak (uncharged)",
     "slotDifficulty": 7,
     "requiresPrevious": false,
     "exact": false,
     "independent": false,
-    "dropRateAttempts": 96.0
+    "dropRateAttempts": 71.0
   },
   {
     "activityIndex": 16,
@@ -1487,7 +1487,7 @@
     "requiresPrevious": false,
     "exact": false,
     "independent": false,
-    "dropRateAttempts": 92.0
+    "dropRateAttempts": 69.0
   },
   {
     "activityIndex": 16,
@@ -1532,7 +1532,7 @@
   {
     "activityIndex": 17,
     "itemId": 28321,
-    "itemName": "Eye of the duke",
+    "itemName": "Eye of the Duke",
     "slotDifficulty": 6,
     "requiresPrevious": false,
     "exact": false,
@@ -1622,7 +1622,7 @@
   {
     "activityIndex": 18,
     "itemId": 13225,
-    "itemName": "Tzrek-jad",
+    "itemName": "TzRek-Jad",
     "slotDifficulty": 6,
     "requiresPrevious": false,
     "exact": false,
@@ -1642,7 +1642,7 @@
   {
     "activityIndex": 19,
     "itemId": 28960,
-    "itemName": "Smol heredit",
+    "itemName": "Smol Heredit",
     "slotDifficulty": 8,
     "requiresPrevious": false,
     "exact": false,
@@ -1842,7 +1842,7 @@
   {
     "activityIndex": 22,
     "itemId": 12650,
-    "itemName": "Pet general graardor",
+    "itemName": "Pet General Graardor",
     "slotDifficulty": 7,
     "requiresPrevious": false,
     "exact": false,
@@ -1932,7 +1932,7 @@
   {
     "activityIndex": 23,
     "itemId": 12646,
-    "itemName": "Baby mole",
+    "itemName": "Baby Mole",
     "slotDifficulty": 5,
     "requiresPrevious": false,
     "exact": false,
@@ -1958,6 +1958,16 @@
     "exact": true,
     "independent": false,
     "dropRateAttempts": 1.0
+  },
+  {
+    "activityIndex": 23,
+    "itemId": 33382,
+    "itemName": "Immaculate mole skin",
+    "slotDifficulty": 4,
+    "requiresPrevious": false,
+    "exact": false,
+    "independent": false,
+    "dropRateAttempts": 50.0
   },
   {
     "activityIndex": 23,
@@ -1998,16 +2008,6 @@
     "exact": false,
     "independent": false,
     "dropRateAttempts": 10492.0
-  },
-  {
-    "activityIndex": 23,
-    "itemId": 33382,
-    "itemName": "Immaculate mole skin",
-    "slotDifficulty": 4,
-    "requiresPrevious": false,
-    "exact": false,
-    "independent": false,
-    "dropRateAttempts": 50.0
   },
   {
     "activityIndex": 24,
@@ -2062,7 +2062,7 @@
   {
     "activityIndex": 24,
     "itemId": 21745,
-    "itemName": "Jar of stone",
+    "itemName": "Jar of Stone",
     "slotDifficulty": 7,
     "requiresPrevious": false,
     "exact": false,
@@ -2162,7 +2162,7 @@
   {
     "activityIndex": 26,
     "itemId": 30066,
-    "itemName": "Tome of earth (empty)",
+    "itemName": "Tome of Earth (empty)",
     "slotDifficulty": 5,
     "requiresPrevious": false,
     "exact": false,
@@ -2202,7 +2202,7 @@
   {
     "activityIndex": 27,
     "itemId": 21291,
-    "itemName": "Jal-nib-rek",
+    "itemName": "Jal-Nib-Rek",
     "slotDifficulty": 8,
     "requiresPrevious": false,
     "exact": false,
@@ -2242,7 +2242,7 @@
   {
     "activityIndex": 28,
     "itemId": 12647,
-    "itemName": "Kalphite princess",
+    "itemName": "Kalphite Princess",
     "slotDifficulty": 7,
     "requiresPrevious": false,
     "exact": false,
@@ -2262,7 +2262,7 @@
   {
     "activityIndex": 28,
     "itemId": 12885,
-    "itemName": "Jar of sand",
+    "itemName": "Jar of Sand",
     "slotDifficulty": 7,
     "requiresPrevious": false,
     "exact": false,
@@ -2312,7 +2312,7 @@
   {
     "activityIndex": 29,
     "itemId": 12653,
-    "itemName": "Prince black dragon",
+    "itemName": "Prince Black Dragon",
     "slotDifficulty": 7,
     "requiresPrevious": false,
     "exact": false,
@@ -2362,7 +2362,7 @@
   {
     "activityIndex": 30,
     "itemId": 12655,
-    "itemName": "Pet kraken",
+    "itemName": "Pet Kraken",
     "slotDifficulty": 6,
     "requiresPrevious": false,
     "exact": false,
@@ -2382,7 +2382,7 @@
   {
     "activityIndex": 30,
     "itemId": 11905,
-    "itemName": "Trident of the seas (full)",
+    "itemName": "Trident of the Seas (full)",
     "slotDifficulty": 5,
     "requiresPrevious": false,
     "exact": false,
@@ -2392,7 +2392,7 @@
   {
     "activityIndex": 30,
     "itemId": 12007,
-    "itemName": "Jar of dirt",
+    "itemName": "Jar of Dirt",
     "slotDifficulty": 6,
     "requiresPrevious": false,
     "exact": false,
@@ -2452,7 +2452,7 @@
   {
     "activityIndex": 31,
     "itemId": 12649,
-    "itemName": "Pet kree'arra",
+    "itemName": "Pet Kree'arra",
     "slotDifficulty": 7,
     "requiresPrevious": false,
     "exact": false,
@@ -2572,7 +2572,7 @@
   {
     "activityIndex": 32,
     "itemId": 12652,
-    "itemName": "Pet k'ril tsutsaroth",
+    "itemName": "Pet K'ril Tsutsaroth",
     "slotDifficulty": 7,
     "requiresPrevious": false,
     "exact": false,
@@ -2582,7 +2582,7 @@
   {
     "activityIndex": 32,
     "itemId": 11791,
-    "itemName": "Staff of the dead",
+    "itemName": "Staff of the Dead",
     "slotDifficulty": 5,
     "requiresPrevious": false,
     "exact": false,
@@ -2742,7 +2742,7 @@
   {
     "activityIndex": 34,
     "itemId": 29004,
-    "itemName": "Eclipse moon chestplate",
+    "itemName": "Eclipse Moon chestplate",
     "slotDifficulty": 5,
     "requiresPrevious": false,
     "exact": false,
@@ -2752,7 +2752,7 @@
   {
     "activityIndex": 34,
     "itemId": 29007,
-    "itemName": "Eclipse moon tassets",
+    "itemName": "Eclipse Moon tassets",
     "slotDifficulty": 5,
     "requiresPrevious": false,
     "exact": false,
@@ -2762,7 +2762,7 @@
   {
     "activityIndex": 34,
     "itemId": 29010,
-    "itemName": "Eclipse moon helm",
+    "itemName": "Eclipse Moon helm",
     "slotDifficulty": 5,
     "requiresPrevious": false,
     "exact": false,
@@ -2792,7 +2792,7 @@
   {
     "activityIndex": 35,
     "itemId": 29013,
-    "itemName": "Blue moon chestplate",
+    "itemName": "Blue Moon chestplate",
     "slotDifficulty": 5,
     "requiresPrevious": false,
     "exact": false,
@@ -2802,7 +2802,7 @@
   {
     "activityIndex": 35,
     "itemId": 29016,
-    "itemName": "Blue moon tassets",
+    "itemName": "Blue Moon tassets",
     "slotDifficulty": 5,
     "requiresPrevious": false,
     "exact": false,
@@ -2812,7 +2812,7 @@
   {
     "activityIndex": 35,
     "itemId": 29019,
-    "itemName": "Blue moon helm",
+    "itemName": "Blue Moon helm",
     "slotDifficulty": 5,
     "requiresPrevious": false,
     "exact": false,
@@ -2822,7 +2822,7 @@
   {
     "activityIndex": 35,
     "itemId": 28988,
-    "itemName": "Blue moon spear",
+    "itemName": "Blue Moon spear",
     "slotDifficulty": 5,
     "requiresPrevious": false,
     "exact": false,
@@ -2842,7 +2842,7 @@
   {
     "activityIndex": 36,
     "itemId": 29022,
-    "itemName": "Blood moon chestplate",
+    "itemName": "Blood Moon chestplate",
     "slotDifficulty": 5,
     "requiresPrevious": false,
     "exact": false,
@@ -2852,7 +2852,7 @@
   {
     "activityIndex": 36,
     "itemId": 29025,
-    "itemName": "Blood moon tassets",
+    "itemName": "Blood Moon tassets",
     "slotDifficulty": 5,
     "requiresPrevious": false,
     "exact": false,
@@ -2862,7 +2862,7 @@
   {
     "activityIndex": 36,
     "itemId": 29028,
-    "itemName": "Blood moon helm",
+    "itemName": "Blood Moon helm",
     "slotDifficulty": 5,
     "requiresPrevious": false,
     "exact": false,
@@ -2897,7 +2897,7 @@
     "requiresPrevious": false,
     "exact": false,
     "independent": false,
-    "dropRateAttempts": 3000.0
+    "dropRateAttempts": 1000.0
   },
   {
     "activityIndex": 37,
@@ -2907,7 +2907,7 @@
     "requiresPrevious": false,
     "exact": false,
     "independent": false,
-    "dropRateAttempts": 3096.0
+    "dropRateAttempts": 1032.0
   },
   {
     "activityIndex": 37,
@@ -2917,7 +2917,7 @@
     "requiresPrevious": false,
     "exact": false,
     "independent": false,
-    "dropRateAttempts": 1548.0
+    "dropRateAttempts": 516.0
   },
   {
     "activityIndex": 37,
@@ -2927,7 +2927,7 @@
     "requiresPrevious": false,
     "exact": false,
     "independent": false,
-    "dropRateAttempts": 1032.0
+    "dropRateAttempts": 344.0
   },
   {
     "activityIndex": 37,
@@ -2937,7 +2937,7 @@
     "requiresPrevious": false,
     "exact": false,
     "independent": false,
-    "dropRateAttempts": 1548.0
+    "dropRateAttempts": 516.0
   },
   {
     "activityIndex": 37,
@@ -2947,7 +2947,7 @@
     "requiresPrevious": false,
     "exact": false,
     "independent": false,
-    "dropRateAttempts": 1548.0
+    "dropRateAttempts": 516.0
   },
   {
     "activityIndex": 37,
@@ -2957,7 +2957,7 @@
     "requiresPrevious": false,
     "exact": false,
     "independent": false,
-    "dropRateAttempts": 1548.0
+    "dropRateAttempts": 516.0
   },
   {
     "activityIndex": 37,
@@ -2972,7 +2972,7 @@
   {
     "activityIndex": 38,
     "itemId": 24491,
-    "itemName": "Little nightmare",
+    "itemName": "Little Nightmare",
     "slotDifficulty": 8,
     "requiresPrevious": false,
     "exact": false,
@@ -3062,7 +3062,7 @@
   {
     "activityIndex": 38,
     "itemId": 24495,
-    "itemName": "Jar of dreams",
+    "itemName": "Jar of Dreams",
     "slotDifficulty": 9,
     "requiresPrevious": false,
     "exact": false,
@@ -3072,7 +3072,7 @@
   {
     "activityIndex": 39,
     "itemId": 24491,
-    "itemName": "Little nightmare",
+    "itemName": "Little Nightmare",
     "slotDifficulty": 8,
     "requiresPrevious": false,
     "exact": false,
@@ -3162,7 +3162,7 @@
   {
     "activityIndex": 39,
     "itemId": 24495,
-    "itemName": "Jar of dreams",
+    "itemName": "Jar of Dreams",
     "slotDifficulty": 9,
     "requiresPrevious": false,
     "exact": false,
@@ -3502,7 +3502,7 @@
   {
     "activityIndex": 44,
     "itemId": 23525,
-    "itemName": "Jar of eyes",
+    "itemName": "Jar of Eyes",
     "slotDifficulty": 6,
     "requiresPrevious": false,
     "exact": false,
@@ -3513,7 +3513,7 @@
     "activityIndex": 44,
     "itemId": 23517,
     "itemName": "Giant egg sac (full)",
-    "slotDifficulty": 5,
+    "slotDifficulty": 4,
     "requiresPrevious": false,
     "exact": false,
     "independent": false,
@@ -3528,6 +3528,16 @@
     "exact": false,
     "independent": false,
     "dropRateAttempts": 384.0
+  },
+  {
+    "activityIndex": 44,
+    "itemId": 33133,
+    "itemName": "Pristine spider silk",
+    "slotDifficulty": 4,
+    "requiresPrevious": false,
+    "exact": false,
+    "independent": false,
+    "dropRateAttempts": 50.0
   },
   {
     "activityIndex": 44,
@@ -3568,16 +3578,6 @@
     "exact": false,
     "independent": false,
     "dropRateAttempts": 375.0
-  },
-  {
-    "activityIndex": 44,
-    "itemId": 33133,
-    "itemName": "Pristine spider silk",
-    "slotDifficulty": 2,
-    "requiresPrevious": false,
-    "exact": false,
-    "independent": false,
-    "dropRateAttempts": 384.0
   },
   {
     "activityIndex": 45,
@@ -3672,7 +3672,7 @@
   {
     "activityIndex": 47,
     "itemId": 32921,
-    "itemName": "Jar of feathers",
+    "itemName": "Jar of Feathers",
     "slotDifficulty": 5,
     "requiresPrevious": false,
     "exact": false,
@@ -3697,7 +3697,7 @@
     "requiresPrevious": false,
     "exact": false,
     "independent": false,
-    "dropRateAttempts": 400.0
+    "dropRateAttempts": 256.0
   },
   {
     "activityIndex": 47,
@@ -3762,7 +3762,7 @@
   {
     "activityIndex": 48,
     "itemId": 19701,
-    "itemName": "Jar of darkness",
+    "itemName": "Jar of Darkness",
     "slotDifficulty": 7,
     "requiresPrevious": false,
     "exact": false,
@@ -3882,7 +3882,7 @@
   {
     "activityIndex": 49,
     "itemId": 25576,
-    "itemName": "Tome of water (empty)",
+    "itemName": "Tome of Water (empty)",
     "slotDifficulty": 4,
     "requiresPrevious": false,
     "exact": false,
@@ -3952,7 +3952,7 @@
   {
     "activityIndex": 50,
     "itemId": 12648,
-    "itemName": "Pet smoke devil",
+    "itemName": "Pet Smoke Devil",
     "slotDifficulty": 7,
     "requiresPrevious": false,
     "exact": false,
@@ -3982,7 +3982,7 @@
   {
     "activityIndex": 50,
     "itemId": 25524,
-    "itemName": "Jar of smoke",
+    "itemName": "Jar of Smoke",
     "slotDifficulty": 7,
     "requiresPrevious": false,
     "exact": false,
@@ -4152,7 +4152,7 @@
   {
     "activityIndex": 52,
     "itemId": 27670,
-    "itemName": "Fangs of venenatis",
+    "itemName": "Fangs of Venenatis",
     "slotDifficulty": 5,
     "requiresPrevious": false,
     "exact": false,
@@ -4232,7 +4232,7 @@
   {
     "activityIndex": 53,
     "itemId": 27673,
-    "itemName": "Skull of vet'ion",
+    "itemName": "Skull of Vet'ion",
     "slotDifficulty": 5,
     "requiresPrevious": false,
     "exact": false,
@@ -4322,7 +4322,7 @@
   {
     "activityIndex": 54,
     "itemId": 22106,
-    "itemName": "Jar of decay",
+    "itemName": "Jar of Decay",
     "slotDifficulty": 7,
     "requiresPrevious": false,
     "exact": false,
@@ -4482,7 +4482,7 @@
   {
     "activityIndex": 56,
     "itemId": 20716,
-    "itemName": "Tome of fire (empty)",
+    "itemName": "Tome of Fire (empty)",
     "slotDifficulty": 5,
     "requiresPrevious": false,
     "exact": false,
@@ -4732,7 +4732,7 @@
   {
     "activityIndex": 59,
     "itemId": 12921,
-    "itemName": "Pet snakeling",
+    "itemName": "Pet Snakeling",
     "slotDifficulty": 7,
     "requiresPrevious": false,
     "exact": false,
@@ -4762,7 +4762,7 @@
   {
     "activityIndex": 59,
     "itemId": 12936,
-    "itemName": "Jar of swamp",
+    "itemName": "Jar of Swamp",
     "slotDifficulty": 7,
     "requiresPrevious": false,
     "exact": false,
@@ -4837,7 +4837,7 @@
     "requiresPrevious": false,
     "exact": false,
     "independent": false,
-    "dropRateAttempts": 1500.0
+    "dropRateAttempts": 1304.0
   },
   {
     "activityIndex": 60,
@@ -4847,7 +4847,7 @@
     "requiresPrevious": false,
     "exact": false,
     "independent": false,
-    "dropRateAttempts": 1500.0
+    "dropRateAttempts": 1304.0
   },
   {
     "activityIndex": 60,
@@ -4857,7 +4857,7 @@
     "requiresPrevious": false,
     "exact": false,
     "independent": false,
-    "dropRateAttempts": 1500.0
+    "dropRateAttempts": 1304.0
   },
   {
     "activityIndex": 60,
@@ -4867,7 +4867,7 @@
     "requiresPrevious": false,
     "exact": false,
     "independent": false,
-    "dropRateAttempts": 1000.0
+    "dropRateAttempts": 870.0
   },
   {
     "activityIndex": 60,
@@ -4877,7 +4877,7 @@
     "requiresPrevious": false,
     "exact": false,
     "independent": false,
-    "dropRateAttempts": 1000.0
+    "dropRateAttempts": 870.0
   },
   {
     "activityIndex": 60,
@@ -4887,7 +4887,7 @@
     "requiresPrevious": false,
     "exact": false,
     "independent": false,
-    "dropRateAttempts": 1000.0
+    "dropRateAttempts": 652.0
   },
   {
     "activityIndex": 60,
@@ -4897,7 +4897,7 @@
     "requiresPrevious": false,
     "exact": false,
     "independent": false,
-    "dropRateAttempts": 1000.0
+    "dropRateAttempts": 652.0
   },
   {
     "activityIndex": 60,
@@ -4907,7 +4907,7 @@
     "requiresPrevious": false,
     "exact": false,
     "independent": false,
-    "dropRateAttempts": 1000.0
+    "dropRateAttempts": 652.0
   },
   {
     "activityIndex": 60,
@@ -4917,7 +4917,7 @@
     "requiresPrevious": false,
     "exact": false,
     "independent": false,
-    "dropRateAttempts": 150.0
+    "dropRateAttempts": 186.0
   },
   {
     "activityIndex": 60,
@@ -4927,7 +4927,7 @@
     "requiresPrevious": false,
     "exact": false,
     "independent": false,
-    "dropRateAttempts": 150.0
+    "dropRateAttempts": 186.0
   },
   {
     "activityIndex": 60,
@@ -4937,7 +4937,7 @@
     "requiresPrevious": false,
     "exact": false,
     "independent": false,
-    "dropRateAttempts": 750.0
+    "dropRateAttempts": 652.0
   },
   {
     "activityIndex": 60,
@@ -4947,7 +4947,7 @@
     "requiresPrevious": false,
     "exact": false,
     "independent": false,
-    "dropRateAttempts": 750.0
+    "dropRateAttempts": 652.0
   },
   {
     "activityIndex": 60,
@@ -5007,7 +5007,7 @@
     "requiresPrevious": false,
     "exact": false,
     "independent": false,
-    "dropRateAttempts": 1200.0
+    "dropRateAttempts": 974.0
   },
   {
     "activityIndex": 61,
@@ -5017,7 +5017,7 @@
     "requiresPrevious": false,
     "exact": false,
     "independent": false,
-    "dropRateAttempts": 1200.0
+    "dropRateAttempts": 974.0
   },
   {
     "activityIndex": 61,
@@ -5027,7 +5027,7 @@
     "requiresPrevious": false,
     "exact": false,
     "independent": false,
-    "dropRateAttempts": 1200.0
+    "dropRateAttempts": 974.0
   },
   {
     "activityIndex": 61,
@@ -5037,7 +5037,7 @@
     "requiresPrevious": false,
     "exact": false,
     "independent": false,
-    "dropRateAttempts": 800.0
+    "dropRateAttempts": 649.0
   },
   {
     "activityIndex": 61,
@@ -5047,7 +5047,7 @@
     "requiresPrevious": false,
     "exact": false,
     "independent": false,
-    "dropRateAttempts": 800.0
+    "dropRateAttempts": 487.0
   },
   {
     "activityIndex": 61,
@@ -5057,7 +5057,7 @@
     "requiresPrevious": false,
     "exact": false,
     "independent": false,
-    "dropRateAttempts": 800.0
+    "dropRateAttempts": 487.0
   },
   {
     "activityIndex": 61,
@@ -5067,7 +5067,7 @@
     "requiresPrevious": false,
     "exact": false,
     "independent": false,
-    "dropRateAttempts": 800.0
+    "dropRateAttempts": 487.0
   },
   {
     "activityIndex": 61,
@@ -5077,7 +5077,7 @@
     "requiresPrevious": false,
     "exact": false,
     "independent": false,
-    "dropRateAttempts": 800.0
+    "dropRateAttempts": 649.0
   },
   {
     "activityIndex": 61,
@@ -5087,7 +5087,7 @@
     "requiresPrevious": false,
     "exact": false,
     "independent": false,
-    "dropRateAttempts": 120.0
+    "dropRateAttempts": 162.0
   },
   {
     "activityIndex": 61,
@@ -5097,7 +5097,7 @@
     "requiresPrevious": false,
     "exact": false,
     "independent": false,
-    "dropRateAttempts": 120.0
+    "dropRateAttempts": 162.0
   },
   {
     "activityIndex": 61,
@@ -5107,7 +5107,7 @@
     "requiresPrevious": false,
     "exact": false,
     "independent": false,
-    "dropRateAttempts": 600.0
+    "dropRateAttempts": 487.0
   },
   {
     "activityIndex": 61,
@@ -5117,7 +5117,7 @@
     "requiresPrevious": false,
     "exact": false,
     "independent": false,
-    "dropRateAttempts": 600.0
+    "dropRateAttempts": 487.0
   },
   {
     "activityIndex": 61,
@@ -5212,7 +5212,7 @@
   {
     "activityIndex": 62,
     "itemId": 22473,
-    "itemName": "Lil' zik",
+    "itemName": "Lil' Zik",
     "slotDifficulty": 8,
     "requiresPrevious": false,
     "exact": false,
@@ -5222,7 +5222,7 @@
   {
     "activityIndex": 62,
     "itemId": 22486,
-    "itemName": "Scythe of vitur (uncharged)",
+    "itemName": "Scythe of Vitur (uncharged)",
     "slotDifficulty": 8,
     "requiresPrevious": false,
     "exact": false,
@@ -5352,7 +5352,7 @@
   {
     "activityIndex": 63,
     "itemId": 22473,
-    "itemName": "Lil' zik",
+    "itemName": "Lil' Zik",
     "slotDifficulty": 8,
     "requiresPrevious": false,
     "exact": false,
@@ -5362,7 +5362,7 @@
   {
     "activityIndex": 63,
     "itemId": 22486,
-    "itemName": "Scythe of vitur (uncharged)",
+    "itemName": "Scythe of Vitur (uncharged)",
     "slotDifficulty": 8,
     "requiresPrevious": false,
     "exact": false,
@@ -5602,7 +5602,7 @@
   {
     "activityIndex": 64,
     "itemId": 27279,
-    "itemName": "Thread of elidinis",
+    "itemName": "Thread of Elidinis",
     "slotDifficulty": 5,
     "requiresPrevious": false,
     "exact": false,
@@ -5612,7 +5612,7 @@
   {
     "activityIndex": 64,
     "itemId": 27283,
-    "itemName": "Breach of the scarab",
+    "itemName": "Breach of the Scarab",
     "slotDifficulty": 6,
     "requiresPrevious": false,
     "exact": false,
@@ -5622,7 +5622,7 @@
   {
     "activityIndex": 64,
     "itemId": 27285,
-    "itemName": "Eye of the corruptor",
+    "itemName": "Eye of the Corruptor",
     "slotDifficulty": 6,
     "requiresPrevious": false,
     "exact": false,
@@ -5632,7 +5632,7 @@
   {
     "activityIndex": 64,
     "itemId": 27289,
-    "itemName": "Jewel of the sun",
+    "itemName": "Jewel of the Sun",
     "slotDifficulty": 6,
     "requiresPrevious": false,
     "exact": false,
@@ -5642,7 +5642,7 @@
   {
     "activityIndex": 64,
     "itemId": 30893,
-    "itemName": "Jewel of amascut",
+    "itemName": "Jewel of Amascut",
     "slotDifficulty": 6,
     "requiresPrevious": false,
     "exact": false,
@@ -5792,7 +5792,7 @@
   {
     "activityIndex": 65,
     "itemId": 27279,
-    "itemName": "Thread of elidinis",
+    "itemName": "Thread of Elidinis",
     "slotDifficulty": 5,
     "requiresPrevious": false,
     "exact": false,
@@ -5802,7 +5802,7 @@
   {
     "activityIndex": 65,
     "itemId": 27283,
-    "itemName": "Breach of the scarab",
+    "itemName": "Breach of the Scarab",
     "slotDifficulty": 6,
     "requiresPrevious": false,
     "exact": false,
@@ -5812,7 +5812,7 @@
   {
     "activityIndex": 65,
     "itemId": 27285,
-    "itemName": "Eye of the corruptor",
+    "itemName": "Eye of the Corruptor",
     "slotDifficulty": 6,
     "requiresPrevious": false,
     "exact": false,
@@ -5822,7 +5822,7 @@
   {
     "activityIndex": 65,
     "itemId": 27289,
-    "itemName": "Jewel of the sun",
+    "itemName": "Jewel of the Sun",
     "slotDifficulty": 6,
     "requiresPrevious": false,
     "exact": false,
@@ -5832,7 +5832,7 @@
   {
     "activityIndex": 65,
     "itemId": 30893,
-    "itemName": "Jewel of amascut",
+    "itemName": "Jewel of Amascut",
     "slotDifficulty": 6,
     "requiresPrevious": false,
     "exact": false,
@@ -5982,7 +5982,7 @@
   {
     "activityIndex": 66,
     "itemId": 27279,
-    "itemName": "Thread of elidinis",
+    "itemName": "Thread of Elidinis",
     "slotDifficulty": 5,
     "requiresPrevious": false,
     "exact": false,
@@ -5992,7 +5992,7 @@
   {
     "activityIndex": 66,
     "itemId": 27283,
-    "itemName": "Breach of the scarab",
+    "itemName": "Breach of the Scarab",
     "slotDifficulty": 6,
     "requiresPrevious": false,
     "exact": false,
@@ -6002,7 +6002,7 @@
   {
     "activityIndex": 66,
     "itemId": 27285,
-    "itemName": "Eye of the corruptor",
+    "itemName": "Eye of the Corruptor",
     "slotDifficulty": 6,
     "requiresPrevious": false,
     "exact": false,
@@ -6012,7 +6012,7 @@
   {
     "activityIndex": 66,
     "itemId": 27289,
-    "itemName": "Jewel of the sun",
+    "itemName": "Jewel of the Sun",
     "slotDifficulty": 6,
     "requiresPrevious": false,
     "exact": false,
@@ -6022,7 +6022,7 @@
   {
     "activityIndex": 66,
     "itemId": 30893,
-    "itemName": "Jewel of amascut",
+    "itemName": "Jewel of Amascut",
     "slotDifficulty": 6,
     "requiresPrevious": false,
     "exact": false,
@@ -6122,7 +6122,7 @@
   {
     "activityIndex": 67,
     "itemId": 27377,
-    "itemName": "Remnant of akkha",
+    "itemName": "Remnant of Akkha",
     "slotDifficulty": 8,
     "requiresPrevious": false,
     "exact": false,
@@ -6132,7 +6132,7 @@
   {
     "activityIndex": 67,
     "itemId": 27378,
-    "itemName": "Remnant of ba-ba",
+    "itemName": "Remnant of Ba-Ba",
     "slotDifficulty": 8,
     "requiresPrevious": false,
     "exact": false,
@@ -6142,7 +6142,7 @@
   {
     "activityIndex": 67,
     "itemId": 27379,
-    "itemName": "Remnant of kephri",
+    "itemName": "Remnant of Kephri",
     "slotDifficulty": 8,
     "requiresPrevious": false,
     "exact": false,
@@ -6152,7 +6152,7 @@
   {
     "activityIndex": 67,
     "itemId": 27380,
-    "itemName": "Remnant of zebak",
+    "itemName": "Remnant of Zebak",
     "slotDifficulty": 8,
     "requiresPrevious": false,
     "exact": false,
@@ -6292,7 +6292,7 @@
   {
     "activityIndex": 68,
     "itemId": 23321,
-    "itemName": "Rune scimitar ornament kit (guthix)",
+    "itemName": "Rune scimitar ornament kit (Guthix)",
     "slotDifficulty": 2,
     "requiresPrevious": false,
     "exact": false,
@@ -6302,7 +6302,7 @@
   {
     "activityIndex": 68,
     "itemId": 23324,
-    "itemName": "Rune scimitar ornament kit (saradomin)",
+    "itemName": "Rune scimitar ornament kit (Saradomin)",
     "slotDifficulty": 2,
     "requiresPrevious": false,
     "exact": false,
@@ -6312,7 +6312,7 @@
   {
     "activityIndex": 68,
     "itemId": 23327,
-    "itemName": "Rune scimitar ornament kit (zamorak)",
+    "itemName": "Rune scimitar ornament kit (Zamorak)",
     "slotDifficulty": 2,
     "requiresPrevious": false,
     "exact": false,
@@ -7482,7 +7482,7 @@
   {
     "activityIndex": 69,
     "itemId": 23363,
-    "itemName": "Staff of bob the cat",
+    "itemName": "Staff of Bob the Cat",
     "slotDifficulty": 3,
     "requiresPrevious": false,
     "exact": false,
@@ -9832,7 +9832,7 @@
   {
     "activityIndex": 71,
     "itemId": 2581,
-    "itemName": "Robin hood hat",
+    "itemName": "Robin Hood hat",
     "slotDifficulty": 5,
     "requiresPrevious": false,
     "exact": false,
@@ -11172,7 +11172,7 @@
   {
     "activityIndex": 71,
     "itemId": 10334,
-    "itemName": "3rd age range coif",
+    "itemName": "3rd Age range coif",
     "slotDifficulty": 10,
     "requiresPrevious": false,
     "exact": false,
@@ -11182,7 +11182,7 @@
   {
     "activityIndex": 71,
     "itemId": 10330,
-    "itemName": "3rd age range top",
+    "itemName": "3rd Age range top",
     "slotDifficulty": 10,
     "requiresPrevious": false,
     "exact": false,
@@ -11192,7 +11192,7 @@
   {
     "activityIndex": 71,
     "itemId": 10332,
-    "itemName": "3rd age range legs",
+    "itemName": "3rd Age range legs",
     "slotDifficulty": 10,
     "requiresPrevious": false,
     "exact": false,
@@ -11202,7 +11202,7 @@
   {
     "activityIndex": 71,
     "itemId": 10336,
-    "itemName": "3rd age vambraces",
+    "itemName": "3rd Age vambraces",
     "slotDifficulty": 10,
     "requiresPrevious": false,
     "exact": false,
@@ -11212,7 +11212,7 @@
   {
     "activityIndex": 71,
     "itemId": 10338,
-    "itemName": "3rd age robe top",
+    "itemName": "3rd Age robe top",
     "slotDifficulty": 10,
     "requiresPrevious": false,
     "exact": false,
@@ -11222,7 +11222,7 @@
   {
     "activityIndex": 71,
     "itemId": 10340,
-    "itemName": "3rd age robe",
+    "itemName": "3rd Age robe",
     "slotDifficulty": 10,
     "requiresPrevious": false,
     "exact": false,
@@ -11232,7 +11232,7 @@
   {
     "activityIndex": 71,
     "itemId": 10342,
-    "itemName": "3rd age mage hat",
+    "itemName": "3rd Age mage hat",
     "slotDifficulty": 10,
     "requiresPrevious": false,
     "exact": false,
@@ -11242,7 +11242,7 @@
   {
     "activityIndex": 71,
     "itemId": 10344,
-    "itemName": "3rd age amulet",
+    "itemName": "3rd Age amulet",
     "slotDifficulty": 10,
     "requiresPrevious": false,
     "exact": false,
@@ -11252,7 +11252,7 @@
   {
     "activityIndex": 71,
     "itemId": 23242,
-    "itemName": "3rd age plateskirt",
+    "itemName": "3rd Age plateskirt",
     "slotDifficulty": 10,
     "requiresPrevious": false,
     "exact": false,
@@ -11262,7 +11262,7 @@
   {
     "activityIndex": 71,
     "itemId": 10346,
-    "itemName": "3rd age platelegs",
+    "itemName": "3rd Age platelegs",
     "slotDifficulty": 10,
     "requiresPrevious": false,
     "exact": false,
@@ -11272,7 +11272,7 @@
   {
     "activityIndex": 71,
     "itemId": 10348,
-    "itemName": "3rd age platebody",
+    "itemName": "3rd Age platebody",
     "slotDifficulty": 10,
     "requiresPrevious": false,
     "exact": false,
@@ -11282,7 +11282,7 @@
   {
     "activityIndex": 71,
     "itemId": 10350,
-    "itemName": "3rd age full helmet",
+    "itemName": "3rd Age full helmet",
     "slotDifficulty": 10,
     "requiresPrevious": false,
     "exact": false,
@@ -11292,7 +11292,7 @@
   {
     "activityIndex": 71,
     "itemId": 10352,
-    "itemName": "3rd age kiteshield",
+    "itemName": "3rd Age kiteshield",
     "slotDifficulty": 10,
     "requiresPrevious": false,
     "exact": false,
@@ -11922,7 +11922,7 @@
   {
     "activityIndex": 72,
     "itemId": 23185,
-    "itemName": "Ring of 3rd age",
+    "itemName": "Ring of 3rd Age",
     "slotDifficulty": 7,
     "requiresPrevious": false,
     "exact": false,
@@ -12532,7 +12532,7 @@
   {
     "activityIndex": 72,
     "itemId": 20014,
-    "itemName": "3rd age pickaxe",
+    "itemName": "3rd Age pickaxe",
     "slotDifficulty": 10,
     "requiresPrevious": false,
     "exact": false,
@@ -12542,7 +12542,7 @@
   {
     "activityIndex": 72,
     "itemId": 20011,
-    "itemName": "3rd age axe",
+    "itemName": "3rd Age axe",
     "slotDifficulty": 10,
     "requiresPrevious": false,
     "exact": false,
@@ -12552,7 +12552,7 @@
   {
     "activityIndex": 72,
     "itemId": 12426,
-    "itemName": "3rd age longsword",
+    "itemName": "3rd Age longsword",
     "slotDifficulty": 10,
     "requiresPrevious": false,
     "exact": false,
@@ -12562,7 +12562,7 @@
   {
     "activityIndex": 72,
     "itemId": 12422,
-    "itemName": "3rd age wand",
+    "itemName": "3rd Age wand",
     "slotDifficulty": 10,
     "requiresPrevious": false,
     "exact": false,
@@ -12572,7 +12572,7 @@
   {
     "activityIndex": 72,
     "itemId": 12437,
-    "itemName": "3rd age cloak",
+    "itemName": "3rd Age cloak",
     "slotDifficulty": 10,
     "requiresPrevious": false,
     "exact": false,
@@ -12582,7 +12582,7 @@
   {
     "activityIndex": 72,
     "itemId": 12424,
-    "itemName": "3rd age bow",
+    "itemName": "3rd Age bow",
     "slotDifficulty": 10,
     "requiresPrevious": false,
     "exact": false,
@@ -12592,7 +12592,7 @@
   {
     "activityIndex": 72,
     "itemId": 10334,
-    "itemName": "3rd age range coif",
+    "itemName": "3rd Age range coif",
     "slotDifficulty": 10,
     "requiresPrevious": false,
     "exact": false,
@@ -12602,7 +12602,7 @@
   {
     "activityIndex": 72,
     "itemId": 10330,
-    "itemName": "3rd age range top",
+    "itemName": "3rd Age range top",
     "slotDifficulty": 10,
     "requiresPrevious": false,
     "exact": false,
@@ -12612,7 +12612,7 @@
   {
     "activityIndex": 72,
     "itemId": 10332,
-    "itemName": "3rd age range legs",
+    "itemName": "3rd Age range legs",
     "slotDifficulty": 10,
     "requiresPrevious": false,
     "exact": false,
@@ -12622,7 +12622,7 @@
   {
     "activityIndex": 72,
     "itemId": 10336,
-    "itemName": "3rd age vambraces",
+    "itemName": "3rd Age vambraces",
     "slotDifficulty": 10,
     "requiresPrevious": false,
     "exact": false,
@@ -12632,7 +12632,7 @@
   {
     "activityIndex": 72,
     "itemId": 10338,
-    "itemName": "3rd age robe top",
+    "itemName": "3rd Age robe top",
     "slotDifficulty": 10,
     "requiresPrevious": false,
     "exact": false,
@@ -12642,7 +12642,7 @@
   {
     "activityIndex": 72,
     "itemId": 10340,
-    "itemName": "3rd age robe",
+    "itemName": "3rd Age robe",
     "slotDifficulty": 10,
     "requiresPrevious": false,
     "exact": false,
@@ -12652,7 +12652,7 @@
   {
     "activityIndex": 72,
     "itemId": 10342,
-    "itemName": "3rd age mage hat",
+    "itemName": "3rd Age mage hat",
     "slotDifficulty": 10,
     "requiresPrevious": false,
     "exact": false,
@@ -12662,7 +12662,7 @@
   {
     "activityIndex": 72,
     "itemId": 10344,
-    "itemName": "3rd age amulet",
+    "itemName": "3rd Age amulet",
     "slotDifficulty": 10,
     "requiresPrevious": false,
     "exact": false,
@@ -12672,7 +12672,7 @@
   {
     "activityIndex": 72,
     "itemId": 23242,
-    "itemName": "3rd age plateskirt",
+    "itemName": "3rd Age plateskirt",
     "slotDifficulty": 10,
     "requiresPrevious": false,
     "exact": false,
@@ -12682,7 +12682,7 @@
   {
     "activityIndex": 72,
     "itemId": 10346,
-    "itemName": "3rd age platelegs",
+    "itemName": "3rd Age platelegs",
     "slotDifficulty": 10,
     "requiresPrevious": false,
     "exact": false,
@@ -12692,7 +12692,7 @@
   {
     "activityIndex": 72,
     "itemId": 10348,
-    "itemName": "3rd age platebody",
+    "itemName": "3rd Age platebody",
     "slotDifficulty": 10,
     "requiresPrevious": false,
     "exact": false,
@@ -12702,7 +12702,7 @@
   {
     "activityIndex": 72,
     "itemId": 10350,
-    "itemName": "3rd age full helmet",
+    "itemName": "3rd Age full helmet",
     "slotDifficulty": 10,
     "requiresPrevious": false,
     "exact": false,
@@ -12712,7 +12712,7 @@
   {
     "activityIndex": 72,
     "itemId": 10352,
-    "itemName": "3rd age kiteshield",
+    "itemName": "3rd Age kiteshield",
     "slotDifficulty": 10,
     "requiresPrevious": false,
     "exact": false,
@@ -12722,7 +12722,7 @@
   {
     "activityIndex": 72,
     "itemId": 23339,
-    "itemName": "3rd age druidic robe bottoms",
+    "itemName": "3rd Age druidic robe bottoms",
     "slotDifficulty": 10,
     "requiresPrevious": false,
     "exact": false,
@@ -12732,7 +12732,7 @@
   {
     "activityIndex": 72,
     "itemId": 23336,
-    "itemName": "3rd age druidic robe top",
+    "itemName": "3rd Age druidic robe top",
     "slotDifficulty": 10,
     "requiresPrevious": false,
     "exact": false,
@@ -12742,7 +12742,7 @@
   {
     "activityIndex": 72,
     "itemId": 23342,
-    "itemName": "3rd age druidic staff",
+    "itemName": "3rd Age druidic staff",
     "slotDifficulty": 10,
     "requiresPrevious": false,
     "exact": false,
@@ -12752,7 +12752,7 @@
   {
     "activityIndex": 72,
     "itemId": 23345,
-    "itemName": "3rd age druidic cloak",
+    "itemName": "3rd Age druidic cloak",
     "slotDifficulty": 10,
     "requiresPrevious": false,
     "exact": false,
@@ -13482,7 +13482,7 @@
   {
     "activityIndex": 73,
     "itemId": 23185,
-    "itemName": "Ring of 3rd age",
+    "itemName": "Ring of 3rd Age",
     "slotDifficulty": 7,
     "requiresPrevious": false,
     "exact": false,
@@ -13972,7 +13972,7 @@
   {
     "activityIndex": 73,
     "itemId": 20014,
-    "itemName": "3rd age pickaxe",
+    "itemName": "3rd Age pickaxe",
     "slotDifficulty": 10,
     "requiresPrevious": false,
     "exact": false,
@@ -13982,7 +13982,7 @@
   {
     "activityIndex": 73,
     "itemId": 20011,
-    "itemName": "3rd age axe",
+    "itemName": "3rd Age axe",
     "slotDifficulty": 10,
     "requiresPrevious": false,
     "exact": false,
@@ -13992,7 +13992,7 @@
   {
     "activityIndex": 73,
     "itemId": 12426,
-    "itemName": "3rd age longsword",
+    "itemName": "3rd Age longsword",
     "slotDifficulty": 10,
     "requiresPrevious": false,
     "exact": false,
@@ -14002,7 +14002,7 @@
   {
     "activityIndex": 73,
     "itemId": 12422,
-    "itemName": "3rd age wand",
+    "itemName": "3rd Age wand",
     "slotDifficulty": 10,
     "requiresPrevious": false,
     "exact": false,
@@ -14012,7 +14012,7 @@
   {
     "activityIndex": 73,
     "itemId": 12437,
-    "itemName": "3rd age cloak",
+    "itemName": "3rd Age cloak",
     "slotDifficulty": 10,
     "requiresPrevious": false,
     "exact": false,
@@ -14022,7 +14022,7 @@
   {
     "activityIndex": 73,
     "itemId": 12424,
-    "itemName": "3rd age bow",
+    "itemName": "3rd Age bow",
     "slotDifficulty": 10,
     "requiresPrevious": false,
     "exact": false,
@@ -14032,7 +14032,7 @@
   {
     "activityIndex": 73,
     "itemId": 10334,
-    "itemName": "3rd age range coif",
+    "itemName": "3rd Age range coif",
     "slotDifficulty": 10,
     "requiresPrevious": false,
     "exact": false,
@@ -14042,7 +14042,7 @@
   {
     "activityIndex": 73,
     "itemId": 10330,
-    "itemName": "3rd age range top",
+    "itemName": "3rd Age range top",
     "slotDifficulty": 10,
     "requiresPrevious": false,
     "exact": false,
@@ -14052,7 +14052,7 @@
   {
     "activityIndex": 73,
     "itemId": 10332,
-    "itemName": "3rd age range legs",
+    "itemName": "3rd Age range legs",
     "slotDifficulty": 10,
     "requiresPrevious": false,
     "exact": false,
@@ -14062,7 +14062,7 @@
   {
     "activityIndex": 73,
     "itemId": 10336,
-    "itemName": "3rd age vambraces",
+    "itemName": "3rd Age vambraces",
     "slotDifficulty": 10,
     "requiresPrevious": false,
     "exact": false,
@@ -14072,7 +14072,7 @@
   {
     "activityIndex": 73,
     "itemId": 10338,
-    "itemName": "3rd age robe top",
+    "itemName": "3rd Age robe top",
     "slotDifficulty": 10,
     "requiresPrevious": false,
     "exact": false,
@@ -14082,7 +14082,7 @@
   {
     "activityIndex": 73,
     "itemId": 10340,
-    "itemName": "3rd age robe",
+    "itemName": "3rd Age robe",
     "slotDifficulty": 10,
     "requiresPrevious": false,
     "exact": false,
@@ -14092,7 +14092,7 @@
   {
     "activityIndex": 73,
     "itemId": 10342,
-    "itemName": "3rd age mage hat",
+    "itemName": "3rd Age mage hat",
     "slotDifficulty": 10,
     "requiresPrevious": false,
     "exact": false,
@@ -14102,7 +14102,7 @@
   {
     "activityIndex": 73,
     "itemId": 10344,
-    "itemName": "3rd age amulet",
+    "itemName": "3rd Age amulet",
     "slotDifficulty": 10,
     "requiresPrevious": false,
     "exact": false,
@@ -14112,7 +14112,7 @@
   {
     "activityIndex": 73,
     "itemId": 23242,
-    "itemName": "3rd age plateskirt",
+    "itemName": "3rd Age plateskirt",
     "slotDifficulty": 10,
     "requiresPrevious": false,
     "exact": false,
@@ -14122,7 +14122,7 @@
   {
     "activityIndex": 73,
     "itemId": 10346,
-    "itemName": "3rd age platelegs",
+    "itemName": "3rd Age platelegs",
     "slotDifficulty": 10,
     "requiresPrevious": false,
     "exact": false,
@@ -14132,7 +14132,7 @@
   {
     "activityIndex": 73,
     "itemId": 10348,
-    "itemName": "3rd age platebody",
+    "itemName": "3rd Age platebody",
     "slotDifficulty": 10,
     "requiresPrevious": false,
     "exact": false,
@@ -14142,7 +14142,7 @@
   {
     "activityIndex": 73,
     "itemId": 10350,
-    "itemName": "3rd age full helmet",
+    "itemName": "3rd Age full helmet",
     "slotDifficulty": 10,
     "requiresPrevious": false,
     "exact": false,
@@ -14152,7 +14152,7 @@
   {
     "activityIndex": 73,
     "itemId": 10352,
-    "itemName": "3rd age kiteshield",
+    "itemName": "3rd Age kiteshield",
     "slotDifficulty": 10,
     "requiresPrevious": false,
     "exact": false,
@@ -14162,7 +14162,7 @@
   {
     "activityIndex": 73,
     "itemId": 23339,
-    "itemName": "3rd age druidic robe bottoms",
+    "itemName": "3rd Age druidic robe bottoms",
     "slotDifficulty": 10,
     "requiresPrevious": false,
     "exact": false,
@@ -14172,7 +14172,7 @@
   {
     "activityIndex": 73,
     "itemId": 23336,
-    "itemName": "3rd age druidic robe top",
+    "itemName": "3rd Age druidic robe top",
     "slotDifficulty": 10,
     "requiresPrevious": false,
     "exact": false,
@@ -14182,7 +14182,7 @@
   {
     "activityIndex": 73,
     "itemId": 23342,
-    "itemName": "3rd age druidic staff",
+    "itemName": "3rd Age druidic staff",
     "slotDifficulty": 10,
     "requiresPrevious": false,
     "exact": false,
@@ -14192,7 +14192,7 @@
   {
     "activityIndex": 73,
     "itemId": 23345,
-    "itemName": "3rd age druidic cloak",
+    "itemName": "3rd Age druidic cloak",
     "slotDifficulty": 10,
     "requiresPrevious": false,
     "exact": false,
@@ -14942,7 +14942,7 @@
   {
     "activityIndex": 74,
     "itemId": 12703,
-    "itemName": "Pet penance queen",
+    "itemName": "Pet Penance Queen",
     "slotDifficulty": 8,
     "requiresPrevious": false,
     "exact": false,
@@ -15162,7 +15162,7 @@
   {
     "activityIndex": 77,
     "itemId": 31757,
-    "itemName": "Heart of ithell",
+    "itemName": "Heart of Ithell",
     "slotDifficulty": 5,
     "requiresPrevious": false,
     "exact": true,
@@ -15288,6 +15288,16 @@
     "exact": true,
     "independent": true,
     "dropRateAttempts": 0.0
+  },
+  {
+    "activityIndex": 78,
+    "itemId": 20659,
+    "itemName": "Giant Squirrel",
+    "slotDifficulty": 8,
+    "requiresPrevious": false,
+    "exact": false,
+    "independent": false,
+    "dropRateAttempts": 26322.0
   },
   {
     "activityIndex": 79,
@@ -15922,7 +15932,7 @@
   {
     "activityIndex": 84,
     "itemId": 26850,
-    "itemName": "Hat of the eye",
+    "itemName": "Hat of the Eye",
     "slotDifficulty": 3,
     "requiresPrevious": false,
     "exact": false,
@@ -15932,7 +15942,7 @@
   {
     "activityIndex": 84,
     "itemId": 26852,
-    "itemName": "Robe top of the eye",
+    "itemName": "Robe top of the Eye",
     "slotDifficulty": 3,
     "requiresPrevious": false,
     "exact": false,
@@ -15942,7 +15952,7 @@
   {
     "activityIndex": 84,
     "itemId": 26854,
-    "itemName": "Robe bottoms of the eye",
+    "itemName": "Robe bottoms of the Eye",
     "slotDifficulty": 3,
     "requiresPrevious": false,
     "exact": false,
@@ -15952,7 +15962,7 @@
   {
     "activityIndex": 84,
     "itemId": 26856,
-    "itemName": "Boots of the eye",
+    "itemName": "Boots of the Eye",
     "slotDifficulty": 3,
     "requiresPrevious": false,
     "exact": false,
@@ -16180,6 +16190,16 @@
     "dropRateAttempts": 200.0
   },
   {
+    "activityIndex": 86,
+    "itemId": 20659,
+    "itemName": "Giant Squirrel",
+    "slotDifficulty": 8,
+    "requiresPrevious": false,
+    "exact": false,
+    "independent": false,
+    "dropRateAttempts": 1035.0
+  },
+  {
     "activityIndex": 87,
     "itemId": 24189,
     "itemName": "Deadman's chest",
@@ -16262,7 +16282,7 @@
   {
     "activityIndex": 87,
     "itemId": 24868,
-    "itemName": "Golden armadyl special attack",
+    "itemName": "Golden Armadyl special attack",
     "slotDifficulty": 4,
     "requiresPrevious": false,
     "exact": false,
@@ -16272,7 +16292,7 @@
   {
     "activityIndex": 87,
     "itemId": 24869,
-    "itemName": "Golden bandos special attack",
+    "itemName": "Golden Bandos special attack",
     "slotDifficulty": 4,
     "requiresPrevious": false,
     "exact": false,
@@ -16282,7 +16302,7 @@
   {
     "activityIndex": 87,
     "itemId": 24870,
-    "itemName": "Golden saradomin special attack",
+    "itemName": "Golden Saradomin special attack",
     "slotDifficulty": 4,
     "requiresPrevious": false,
     "exact": false,
@@ -16292,7 +16312,7 @@
   {
     "activityIndex": 87,
     "itemId": 24871,
-    "itemName": "Golden zamorak special attack",
+    "itemName": "Golden Zamorak special attack",
     "slotDifficulty": 4,
     "requiresPrevious": false,
     "exact": false,
@@ -16912,7 +16932,7 @@
   {
     "activityIndex": 94,
     "itemId": 12851,
-    "itemName": "Amulet of the damned (full)",
+    "itemName": "Amulet of the Damned (full)",
     "slotDifficulty": 4,
     "requiresPrevious": false,
     "exact": false,
@@ -17052,7 +17072,7 @@
   {
     "activityIndex": 95,
     "itemId": 25348,
-    "itemName": "Lil' creator",
+    "itemName": "Lil' Creator",
     "slotDifficulty": 6,
     "requiresPrevious": false,
     "exact": false,
@@ -17577,7 +17597,7 @@
     "requiresPrevious": false,
     "exact": true,
     "independent": true,
-    "dropRateAttempts": 50.0
+    "dropRateAttempts": 100.0
   },
   {
     "activityIndex": 101,
@@ -17587,7 +17607,7 @@
     "requiresPrevious": false,
     "exact": true,
     "independent": true,
-    "dropRateAttempts": 50.0
+    "dropRateAttempts": 100.0
   },
   {
     "activityIndex": 101,
@@ -17597,7 +17617,7 @@
     "requiresPrevious": false,
     "exact": true,
     "independent": true,
-    "dropRateAttempts": 50.0
+    "dropRateAttempts": 100.0
   },
   {
     "activityIndex": 101,
@@ -17607,7 +17627,7 @@
     "requiresPrevious": false,
     "exact": true,
     "independent": true,
-    "dropRateAttempts": 50.0
+    "dropRateAttempts": 100.0
   },
   {
     "activityIndex": 101,
@@ -17617,7 +17637,7 @@
     "requiresPrevious": false,
     "exact": false,
     "independent": false,
-    "dropRateAttempts": 267.0
+    "dropRateAttempts": 478.0
   },
   {
     "activityIndex": 101,
@@ -17653,7 +17673,7 @@
     "activityIndex": 101,
     "itemId": 22838,
     "itemName": "Fish sack",
-    "slotDifficulty": 6,
+    "slotDifficulty": 5,
     "requiresPrevious": false,
     "exact": true,
     "independent": true,
@@ -18947,7 +18967,7 @@
     "requiresPrevious": false,
     "exact": true,
     "independent": true,
-    "dropRateAttempts": 1.0
+    "dropRateAttempts": 0.25
   },
   {
     "activityIndex": 130,
@@ -18957,7 +18977,7 @@
     "requiresPrevious": false,
     "exact": true,
     "independent": true,
-    "dropRateAttempts": 1.0
+    "dropRateAttempts": 0.25
   },
   {
     "activityIndex": 130,
@@ -18967,7 +18987,7 @@
     "requiresPrevious": false,
     "exact": true,
     "independent": true,
-    "dropRateAttempts": 1.0
+    "dropRateAttempts": 0.25
   },
   {
     "activityIndex": 130,
@@ -18977,7 +18997,7 @@
     "requiresPrevious": false,
     "exact": true,
     "independent": true,
-    "dropRateAttempts": 1.0
+    "dropRateAttempts": 0.25
   },
   {
     "activityIndex": 130,
@@ -18987,7 +19007,7 @@
     "requiresPrevious": false,
     "exact": true,
     "independent": true,
-    "dropRateAttempts": 1.0
+    "dropRateAttempts": 0.25
   },
   {
     "activityIndex": 130,
@@ -18997,7 +19017,7 @@
     "requiresPrevious": false,
     "exact": true,
     "independent": true,
-    "dropRateAttempts": 1.0
+    "dropRateAttempts": 0.25
   },
   {
     "activityIndex": 130,
@@ -19007,7 +19027,7 @@
     "requiresPrevious": false,
     "exact": true,
     "independent": true,
-    "dropRateAttempts": 1.0
+    "dropRateAttempts": 0.25
   },
   {
     "activityIndex": 130,
@@ -19017,7 +19037,7 @@
     "requiresPrevious": false,
     "exact": true,
     "independent": true,
-    "dropRateAttempts": 1.0
+    "dropRateAttempts": 0.25
   },
   {
     "activityIndex": 130,
@@ -19027,7 +19047,7 @@
     "requiresPrevious": false,
     "exact": true,
     "independent": true,
-    "dropRateAttempts": 1.0
+    "dropRateAttempts": 0.25
   },
   {
     "activityIndex": 130,
@@ -19037,147 +19057,7 @@
     "requiresPrevious": false,
     "exact": true,
     "independent": true,
-    "dropRateAttempts": 1.0
-  },
-  {
-    "activityIndex": 130,
-    "itemId": 32102,
-    "itemName": "Armadylean paint",
-    "slotDifficulty": 3,
-    "requiresPrevious": false,
-    "exact": true,
-    "independent": true,
-    "dropRateAttempts": 1.0
-  },
-  {
-    "activityIndex": 130,
-    "itemId": 32104,
-    "itemName": "Zamorakian paint",
-    "slotDifficulty": 2,
-    "requiresPrevious": false,
-    "exact": true,
-    "independent": true,
-    "dropRateAttempts": 1.0
-  },
-  {
-    "activityIndex": 130,
-    "itemId": 32106,
-    "itemName": "Guthixian paint",
-    "slotDifficulty": 3,
-    "requiresPrevious": false,
-    "exact": true,
-    "independent": true,
-    "dropRateAttempts": 1.0
-  },
-  {
-    "activityIndex": 130,
-    "itemId": 32108,
-    "itemName": "Saradominist paint",
-    "slotDifficulty": 2,
-    "requiresPrevious": false,
-    "exact": true,
-    "independent": true,
-    "dropRateAttempts": 1.0
-  },
-  {
-    "activityIndex": 130,
-    "itemId": 32110,
-    "itemName": "Merchant's paint",
-    "slotDifficulty": 6,
-    "requiresPrevious": false,
-    "exact": true,
-    "independent": true,
-    "dropRateAttempts": 1.2
-  },
-  {
-    "activityIndex": 130,
-    "itemId": 32113,
-    "itemName": "Sandy paint",
-    "slotDifficulty": 2,
-    "requiresPrevious": false,
-    "exact": true,
-    "independent": true,
-    "dropRateAttempts": 1.0
-  },
-  {
-    "activityIndex": 130,
-    "itemId": 32388,
-    "itemName": "Medallion fragment",
-    "slotDifficulty": 3,
-    "requiresPrevious": false,
-    "exact": true,
-    "independent": true,
-    "dropRateAttempts": 1.0
-  },
-  {
-    "activityIndex": 130,
-    "itemId": 32389,
-    "itemName": "Medallion fragment",
-    "slotDifficulty": 3,
-    "requiresPrevious": false,
-    "exact": true,
-    "independent": true,
-    "dropRateAttempts": 1.0
-  },
-  {
-    "activityIndex": 130,
-    "itemId": 32390,
-    "itemName": "Medallion fragment",
-    "slotDifficulty": 3,
-    "requiresPrevious": false,
-    "exact": true,
-    "independent": true,
-    "dropRateAttempts": 1.0
-  },
-  {
-    "activityIndex": 130,
-    "itemId": 32391,
-    "itemName": "Medallion fragment",
-    "slotDifficulty": 3,
-    "requiresPrevious": false,
-    "exact": true,
-    "independent": true,
-    "dropRateAttempts": 1.0
-  },
-  {
-    "activityIndex": 130,
-    "itemId": 32392,
-    "itemName": "Medallion fragment",
-    "slotDifficulty": 3,
-    "requiresPrevious": false,
-    "exact": true,
-    "independent": true,
-    "dropRateAttempts": 1.0
-  },
-  {
-    "activityIndex": 130,
-    "itemId": 32393,
-    "itemName": "Medallion fragment",
-    "slotDifficulty": 3,
-    "requiresPrevious": false,
-    "exact": true,
-    "independent": true,
-    "dropRateAttempts": 1.0
-  },
-  {
-    "activityIndex": 130,
-    "itemId": 32394,
-    "itemName": "Medallion fragment",
-    "slotDifficulty": 3,
-    "requiresPrevious": false,
-    "exact": true,
-    "independent": true,
-    "dropRateAttempts": 1.0
-  },
-  {
-    "activityIndex": 130,
-    "itemId": 32395,
-    "itemName": "Medallion fragment",
-    "slotDifficulty": 3,
-    "requiresPrevious": false,
-    "exact": true,
-    "independent": true,
-    "dropRateAttempts": 1.0
+    "dropRateAttempts": 0.25
   },
   {
     "activityIndex": 130,
@@ -19187,17 +19067,167 @@
     "requiresPrevious": false,
     "exact": true,
     "independent": true,
-    "dropRateAttempts": 1.0
+    "dropRateAttempts": 0.25
   },
   {
     "activityIndex": 130,
     "itemId": 33423,
     "itemName": "Bosun's workbench schematic",
-    "slotDifficulty": 2,
+    "slotDifficulty": 3,
     "requiresPrevious": false,
     "exact": true,
     "independent": true,
-    "dropRateAttempts": 2.0
+    "dropRateAttempts": 0.25
+  },
+  {
+    "activityIndex": 130,
+    "itemId": 32102,
+    "itemName": "Armadylean paint",
+    "slotDifficulty": 3,
+    "requiresPrevious": false,
+    "exact": true,
+    "independent": true,
+    "dropRateAttempts": 0.75
+  },
+  {
+    "activityIndex": 130,
+    "itemId": 32104,
+    "itemName": "Zamorakian paint",
+    "slotDifficulty": 3,
+    "requiresPrevious": false,
+    "exact": true,
+    "independent": true,
+    "dropRateAttempts": 0.75
+  },
+  {
+    "activityIndex": 130,
+    "itemId": 32106,
+    "itemName": "Guthixian paint",
+    "slotDifficulty": 3,
+    "requiresPrevious": false,
+    "exact": true,
+    "independent": true,
+    "dropRateAttempts": 0.75
+  },
+  {
+    "activityIndex": 130,
+    "itemId": 32108,
+    "itemName": "Saradominist paint",
+    "slotDifficulty": 3,
+    "requiresPrevious": false,
+    "exact": true,
+    "independent": true,
+    "dropRateAttempts": 0.75
+  },
+  {
+    "activityIndex": 130,
+    "itemId": 32110,
+    "itemName": "Merchant's paint",
+    "slotDifficulty": 6,
+    "requiresPrevious": false,
+    "exact": true,
+    "independent": true,
+    "dropRateAttempts": 1.0
+  },
+  {
+    "activityIndex": 130,
+    "itemId": 32113,
+    "itemName": "Sandy paint",
+    "slotDifficulty": 3,
+    "requiresPrevious": false,
+    "exact": true,
+    "independent": true,
+    "dropRateAttempts": 0.25
+  },
+  {
+    "activityIndex": 130,
+    "itemId": 32388,
+    "itemName": "Medallion fragment",
+    "slotDifficulty": 3,
+    "requiresPrevious": false,
+    "exact": true,
+    "independent": true,
+    "dropRateAttempts": 0.25
+  },
+  {
+    "activityIndex": 130,
+    "itemId": 32389,
+    "itemName": "Medallion fragment",
+    "slotDifficulty": 3,
+    "requiresPrevious": false,
+    "exact": true,
+    "independent": true,
+    "dropRateAttempts": 0.25
+  },
+  {
+    "activityIndex": 130,
+    "itemId": 32390,
+    "itemName": "Medallion fragment",
+    "slotDifficulty": 3,
+    "requiresPrevious": false,
+    "exact": true,
+    "independent": true,
+    "dropRateAttempts": 0.25
+  },
+  {
+    "activityIndex": 130,
+    "itemId": 32391,
+    "itemName": "Medallion fragment",
+    "slotDifficulty": 3,
+    "requiresPrevious": false,
+    "exact": true,
+    "independent": true,
+    "dropRateAttempts": 0.25
+  },
+  {
+    "activityIndex": 130,
+    "itemId": 32392,
+    "itemName": "Medallion fragment",
+    "slotDifficulty": 3,
+    "requiresPrevious": false,
+    "exact": true,
+    "independent": true,
+    "dropRateAttempts": 0.25
+  },
+  {
+    "activityIndex": 130,
+    "itemId": 32393,
+    "itemName": "Medallion fragment",
+    "slotDifficulty": 3,
+    "requiresPrevious": false,
+    "exact": true,
+    "independent": true,
+    "dropRateAttempts": 0.25
+  },
+  {
+    "activityIndex": 130,
+    "itemId": 32394,
+    "itemName": "Medallion fragment",
+    "slotDifficulty": 3,
+    "requiresPrevious": false,
+    "exact": true,
+    "independent": true,
+    "dropRateAttempts": 0.25
+  },
+  {
+    "activityIndex": 130,
+    "itemId": 32395,
+    "itemName": "Medallion fragment",
+    "slotDifficulty": 3,
+    "requiresPrevious": false,
+    "exact": true,
+    "independent": true,
+    "dropRateAttempts": 0.25
+  },
+  {
+    "activityIndex": 131,
+    "itemId": 20659,
+    "itemName": "Giant Squirrel",
+    "slotDifficulty": 8,
+    "requiresPrevious": false,
+    "exact": false,
+    "independent": false,
+    "dropRateAttempts": 35245.0
   },
   {
     "activityIndex": 131,
@@ -20202,7 +20232,7 @@
   {
     "activityIndex": 138,
     "itemId": 11849,
-    "itemName": "Mark of grace",
+    "itemName": "Mark of Grace",
     "slotDifficulty": 1,
     "requiresPrevious": false,
     "exact": true,
@@ -20331,6 +20361,26 @@
   },
   {
     "activityIndex": 140,
+    "itemId": 31996,
+    "itemName": "Dragon metal sheet",
+    "slotDifficulty": 4,
+    "requiresPrevious": false,
+    "exact": false,
+    "independent": false,
+    "dropRateAttempts": 100.0
+  },
+  {
+    "activityIndex": 140,
+    "itemId": 31406,
+    "itemName": "Dragon nails",
+    "slotDifficulty": 3,
+    "requiresPrevious": false,
+    "exact": false,
+    "independent": false,
+    "dropRateAttempts": 100.0
+  },
+  {
+    "activityIndex": 140,
     "itemId": 31916,
     "itemName": "Dragon cannonball",
     "slotDifficulty": 4,
@@ -20348,26 +20398,6 @@
     "exact": false,
     "independent": false,
     "dropRateAttempts": 35.0
-  },
-  {
-    "activityIndex": 140,
-    "itemId": 31996,
-    "itemName": "Dragon metal sheet",
-    "slotDifficulty": 4,
-    "requiresPrevious": false,
-    "exact": false,
-    "independent": false,
-    "dropRateAttempts": 50.0
-  },
-  {
-    "activityIndex": 140,
-    "itemId": 31406,
-    "itemName": "Dragon nails",
-    "slotDifficulty": 3,
-    "requiresPrevious": false,
-    "exact": false,
-    "independent": false,
-    "dropRateAttempts": 75.0
   },
   {
     "activityIndex": 140,
@@ -20397,7 +20427,7 @@
     "requiresPrevious": false,
     "exact": false,
     "independent": false,
-    "dropRateAttempts": 30.0
+    "dropRateAttempts": 35.0
   },
   {
     "activityIndex": 142,
@@ -20417,7 +20447,7 @@
     "requiresPrevious": false,
     "exact": false,
     "independent": false,
-    "dropRateAttempts": 100.0
+    "dropRateAttempts": 20.0
   },
   {
     "activityIndex": 142,
@@ -20447,7 +20477,7 @@
     "requiresPrevious": false,
     "exact": false,
     "independent": false,
-    "dropRateAttempts": 23.0
+    "dropRateAttempts": 30.0
   },
   {
     "activityIndex": 144,
@@ -20457,7 +20487,7 @@
     "requiresPrevious": false,
     "exact": false,
     "independent": false,
-    "dropRateAttempts": 60.0
+    "dropRateAttempts": 100.0
   },
   {
     "activityIndex": 144,
@@ -20517,7 +20547,7 @@
     "requiresPrevious": false,
     "exact": false,
     "independent": false,
-    "dropRateAttempts": 40.0
+    "dropRateAttempts": 75.0
   },
   {
     "activityIndex": 145,
@@ -20527,7 +20557,7 @@
     "requiresPrevious": false,
     "exact": false,
     "independent": false,
-    "dropRateAttempts": 59.0
+    "dropRateAttempts": 60.0
   },
   {
     "activityIndex": 145,
@@ -20537,7 +20567,7 @@
     "requiresPrevious": false,
     "exact": false,
     "independent": false,
-    "dropRateAttempts": 175.0
+    "dropRateAttempts": 150.0
   },
   {
     "activityIndex": 145,
@@ -20547,7 +20577,7 @@
     "requiresPrevious": false,
     "exact": false,
     "independent": false,
-    "dropRateAttempts": 483328.0
+    "dropRateAttempts": 491520.0
   },
   {
     "activityIndex": 145,
@@ -20557,7 +20587,17 @@
     "requiresPrevious": false,
     "exact": false,
     "independent": false,
-    "dropRateAttempts": 644437.0
+    "dropRateAttempts": 655360.0
+  },
+  {
+    "activityIndex": 146,
+    "itemId": 31283,
+    "itemName": "Soup",
+    "slotDifficulty": 7,
+    "requiresPrevious": false,
+    "exact": false,
+    "independent": false,
+    "dropRateAttempts": 800000.0
   },
   {
     "activityIndex": 146,
@@ -20591,6 +20631,16 @@
   },
   {
     "activityIndex": 147,
+    "itemId": 31283,
+    "itemName": "Soup",
+    "slotDifficulty": 7,
+    "requiresPrevious": false,
+    "exact": false,
+    "independent": false,
+    "dropRateAttempts": 800000.0
+  },
+  {
+    "activityIndex": 147,
     "itemId": 31989,
     "itemName": "Boat bottle (empty)",
     "slotDifficulty": 3,
@@ -20618,6 +20668,16 @@
     "exact": false,
     "independent": false,
     "dropRateAttempts": 3000.0
+  },
+  {
+    "activityIndex": 148,
+    "itemId": 31283,
+    "itemName": "Soup",
+    "slotDifficulty": 7,
+    "requiresPrevious": false,
+    "exact": false,
+    "independent": false,
+    "dropRateAttempts": 800000.0
   },
   {
     "activityIndex": 148,
@@ -20651,6 +20711,26 @@
   },
   {
     "activityIndex": 149,
+    "itemId": 31283,
+    "itemName": "Soup",
+    "slotDifficulty": 7,
+    "requiresPrevious": false,
+    "exact": false,
+    "independent": false,
+    "dropRateAttempts": 800000.0
+  },
+  {
+    "activityIndex": 149,
+    "itemId": 33074,
+    "itemName": "Facility bottle (empty)",
+    "slotDifficulty": 4,
+    "requiresPrevious": false,
+    "exact": false,
+    "independent": false,
+    "dropRateAttempts": 1100.0
+  },
+  {
+    "activityIndex": 149,
     "itemId": 32398,
     "itemName": "Sailors' amulet (inert)",
     "slotDifficulty": 3,
@@ -20670,14 +20750,14 @@
     "dropRateAttempts": 3000.0
   },
   {
-    "activityIndex": 149,
-    "itemId": 33074,
-    "itemName": "Facility bottle (empty)",
-    "slotDifficulty": 3,
+    "activityIndex": 150,
+    "itemId": 31283,
+    "itemName": "Soup",
+    "slotDifficulty": 7,
     "requiresPrevious": false,
     "exact": false,
     "independent": false,
-    "dropRateAttempts": 1000.0
+    "dropRateAttempts": 800000.0
   },
   {
     "activityIndex": 150,
@@ -20688,6 +20768,16 @@
     "exact": false,
     "independent": false,
     "dropRateAttempts": 3000.0
+  },
+  {
+    "activityIndex": 150,
+    "itemId": 33074,
+    "itemName": "Facility bottle (empty)",
+    "slotDifficulty": 4,
+    "requiresPrevious": false,
+    "exact": false,
+    "independent": false,
+    "dropRateAttempts": 900.0
   },
   {
     "activityIndex": 150,
@@ -20710,14 +20800,14 @@
     "dropRateAttempts": 3000.0
   },
   {
-    "activityIndex": 150,
-    "itemId": 33074,
-    "itemName": "Facility bottle (empty)",
-    "slotDifficulty": 3,
+    "activityIndex": 151,
+    "itemId": 31283,
+    "itemName": "Soup",
+    "slotDifficulty": 7,
     "requiresPrevious": false,
     "exact": false,
     "independent": false,
-    "dropRateAttempts": 900.0
+    "dropRateAttempts": 800000.0
   },
   {
     "activityIndex": 151,
@@ -20741,6 +20831,16 @@
   },
   {
     "activityIndex": 151,
+    "itemId": 33074,
+    "itemName": "Facility bottle (empty)",
+    "slotDifficulty": 4,
+    "requiresPrevious": false,
+    "exact": false,
+    "independent": false,
+    "dropRateAttempts": 700.0
+  },
+  {
+    "activityIndex": 151,
     "itemId": 32398,
     "itemName": "Sailors' amulet (inert)",
     "slotDifficulty": 3,
@@ -20760,14 +20860,24 @@
     "dropRateAttempts": 3000.0
   },
   {
-    "activityIndex": 151,
-    "itemId": 33074,
-    "itemName": "Facility bottle (empty)",
-    "slotDifficulty": 3,
+    "activityIndex": 152,
+    "itemId": 31283,
+    "itemName": "Soup",
+    "slotDifficulty": 7,
     "requiresPrevious": false,
     "exact": false,
     "independent": false,
-    "dropRateAttempts": 700.0
+    "dropRateAttempts": 800000.0
+  },
+  {
+    "activityIndex": 152,
+    "itemId": 33074,
+    "itemName": "Facility bottle (empty)",
+    "slotDifficulty": 4,
+    "requiresPrevious": false,
+    "exact": false,
+    "independent": false,
+    "dropRateAttempts": 500.0
   },
   {
     "activityIndex": 152,
@@ -20790,14 +20900,14 @@
     "dropRateAttempts": 3000.0
   },
   {
-    "activityIndex": 152,
-    "itemId": 33074,
-    "itemName": "Facility bottle (empty)",
-    "slotDifficulty": 3,
+    "activityIndex": 153,
+    "itemId": 31283,
+    "itemName": "Soup",
+    "slotDifficulty": 7,
     "requiresPrevious": false,
     "exact": false,
     "independent": false,
-    "dropRateAttempts": 500.0
+    "dropRateAttempts": 800000.0
   },
   {
     "activityIndex": 153,
@@ -20828,6 +20938,16 @@
     "exact": false,
     "independent": false,
     "dropRateAttempts": 20000.0
+  },
+  {
+    "activityIndex": 153,
+    "itemId": 33074,
+    "itemName": "Facility bottle (empty)",
+    "slotDifficulty": 4,
+    "requiresPrevious": false,
+    "exact": false,
+    "independent": false,
+    "dropRateAttempts": 300.0
   },
   {
     "activityIndex": 153,
@@ -20868,16 +20988,6 @@
     "exact": false,
     "independent": false,
     "dropRateAttempts": 13780.0
-  },
-  {
-    "activityIndex": 153,
-    "itemId": 33074,
-    "itemName": "Facility bottle (empty)",
-    "slotDifficulty": 3,
-    "requiresPrevious": false,
-    "exact": false,
-    "independent": false,
-    "dropRateAttempts": 300.0
   },
   {
     "activityIndex": 154,
@@ -21202,7 +21312,7 @@
   {
     "activityIndex": 160,
     "itemId": 20659,
-    "itemName": "Giant squirrel",
+    "itemName": "Giant Squirrel",
     "slotDifficulty": 8,
     "requiresPrevious": false,
     "exact": false,
@@ -21951,6 +22061,16 @@
   },
   {
     "activityIndex": 176,
+    "itemId": 34401,
+    "itemName": "Necklace of Fangs",
+    "slotDifficulty": 3,
+    "requiresPrevious": false,
+    "exact": false,
+    "independent": false,
+    "dropRateAttempts": 129.0
+  },
+  {
+    "activityIndex": 176,
     "itemId": 2366,
     "itemName": "Shield left half",
     "slotDifficulty": 5,
@@ -22293,7 +22413,7 @@
     "activityIndex": 186,
     "itemId": 4125,
     "itemName": "Black boots",
-    "slotDifficulty": 2,
+    "slotDifficulty": 3,
     "requiresPrevious": false,
     "exact": false,
     "independent": false,
@@ -23100,6 +23220,16 @@
     "dropRateAttempts": 512.0
   },
   {
+    "activityIndex": 198,
+    "itemId": 34422,
+    "itemName": "Fire ruby",
+    "slotDifficulty": 3,
+    "requiresPrevious": false,
+    "exact": false,
+    "independent": false,
+    "dropRateAttempts": 64.0
+  },
+  {
     "activityIndex": 199,
     "itemId": 4105,
     "itemName": "Mystic gloves (dark)",
@@ -23572,7 +23702,7 @@
   {
     "activityIndex": 211,
     "itemId": 31243,
-    "itemName": "Horn of plenty (empty)",
+    "itemName": "Horn of Plenty (empty)",
     "slotDifficulty": 5,
     "requiresPrevious": false,
     "exact": true,
@@ -24722,8 +24852,8 @@
   {
     "activityIndex": 241,
     "itemId": 23522,
-    "itemName": "Mask of ranul",
-    "slotDifficulty": 4,
+    "itemName": "Mask of Ranul",
+    "slotDifficulty": 5,
     "requiresPrevious": false,
     "exact": false,
     "independent": false,
@@ -24753,7 +24883,7 @@
     "activityIndex": 242,
     "itemId": 23943,
     "itemName": "Elven signet",
-    "slotDifficulty": 4,
+    "slotDifficulty": 5,
     "requiresPrevious": false,
     "exact": false,
     "independent": false,
@@ -24971,9 +25101,19 @@
   },
   {
     "activityIndex": 251,
+    "itemId": 33124,
+    "itemName": "Beef",
+    "slotDifficulty": 4,
+    "requiresPrevious": false,
+    "exact": false,
+    "independent": false,
+    "dropRateAttempts": 1000.0
+  },
+  {
+    "activityIndex": 251,
     "itemId": 33101,
     "itemName": "Mooleta",
-    "slotDifficulty": 4,
+    "slotDifficulty": 2,
     "requiresPrevious": false,
     "exact": false,
     "independent": false,
@@ -24983,31 +25123,21 @@
     "activityIndex": 251,
     "itemId": 33091,
     "itemName": "Bottomless milk bucket (empty)",
-    "slotDifficulty": 4,
+    "slotDifficulty": 2,
     "requiresPrevious": false,
     "exact": false,
     "independent": false,
-    "dropRateAttempts": 37.5
+    "dropRateAttempts": 37.0
   },
   {
     "activityIndex": 251,
     "itemId": 33093,
     "itemName": "Cow slippers",
-    "slotDifficulty": 5,
+    "slotDifficulty": 2,
     "requiresPrevious": false,
     "exact": false,
     "independent": false,
     "dropRateAttempts": 150.0
-  },
-  {
-    "activityIndex": 251,
-    "itemId": 33124,
-    "itemName": "Beef",
-    "slotDifficulty": 6,
-    "requiresPrevious": false,
-    "exact": false,
-    "independent": false,
-    "dropRateAttempts": 1000.0
   },
   {
     "activityIndex": 252,
@@ -25041,13 +25171,23 @@
   },
   {
     "activityIndex": 253,
+    "itemId": 32093,
+    "itemName": "Inky paint",
+    "slotDifficulty": 6,
+    "requiresPrevious": false,
+    "exact": false,
+    "independent": false,
+    "dropRateAttempts": 1900.0
+  },
+  {
+    "activityIndex": 253,
     "itemId": 31996,
     "itemName": "Dragon metal sheet",
     "slotDifficulty": 4,
     "requiresPrevious": false,
     "exact": false,
     "independent": false,
-    "dropRateAttempts": 45.0
+    "dropRateAttempts": 87.0
   },
   {
     "activityIndex": 253,
@@ -25067,17 +25207,7 @@
     "requiresPrevious": false,
     "exact": false,
     "independent": false,
-    "dropRateAttempts": 90.67
-  },
-  {
-    "activityIndex": 253,
-    "itemId": 32093,
-    "itemName": "Inky paint",
-    "slotDifficulty": 6,
-    "requiresPrevious": false,
-    "exact": false,
-    "independent": false,
-    "dropRateAttempts": 1900.0
+    "dropRateAttempts": 91.0
   },
   {
     "activityIndex": 254,
@@ -25091,43 +25221,13 @@
   },
   {
     "activityIndex": 255,
-    "itemId": 33661,
-    "itemName": "Venator fang",
-    "slotDifficulty": 3,
+    "itemId": 33642,
+    "itemName": "Maggot marquess",
+    "slotDifficulty": 7,
     "requiresPrevious": false,
     "exact": false,
-    "independent": false,
-    "dropRateAttempts": 80.0
-  },
-  {
-    "activityIndex": 255,
-    "itemId": 33663,
-    "itemName": "Venator tooth",
-    "slotDifficulty": 3,
-    "requiresPrevious": false,
-    "exact": false,
-    "independent": false,
-    "dropRateAttempts": 80.0
-  },
-  {
-    "activityIndex": 255,
-    "itemId": 33634,
-    "itemName": "Elder venator fang",
-    "slotDifficulty": 4,
-    "requiresPrevious": false,
-    "exact": false,
-    "independent": false,
-    "dropRateAttempts": 333.3
-  },
-  {
-    "activityIndex": 255,
-    "itemId": 33631,
-    "itemName": "Crimson kisten",
-    "slotDifficulty": 5,
-    "requiresPrevious": false,
-    "exact": false,
-    "independent": false,
-    "dropRateAttempts": 500.0
+    "independent": true,
+    "dropRateAttempts": 1502.0
   },
   {
     "activityIndex": 255,
@@ -25141,83 +25241,43 @@
   },
   {
     "activityIndex": 255,
-    "itemId": 33642,
-    "itemName": "Maggot marquess",
-    "slotDifficulty": 7,
-    "requiresPrevious": false,
-    "exact": false,
-    "independent": true,
-    "dropRateAttempts": 1502.0
-  },
-  {
-    "activityIndex": 256,
-    "itemId": 33663,
-    "itemName": "Venator tooth",
-    "slotDifficulty": 2,
-    "requiresPrevious": false,
-    "exact": false,
-    "independent": false,
-    "dropRateAttempts": 40.0
-  },
-  {
-    "activityIndex": 256,
-    "itemId": 33661,
-    "itemName": "Venator fang",
-    "slotDifficulty": 2,
-    "requiresPrevious": false,
-    "exact": false,
-    "independent": false,
-    "dropRateAttempts": 40.0
-  },
-  {
-    "activityIndex": 256,
-    "itemId": 24777,
-    "itemName": "Blood shard",
-    "slotDifficulty": 5,
-    "requiresPrevious": false,
-    "exact": false,
-    "independent": false,
-    "dropRateAttempts": 1000.0
-  },
-  {
-    "activityIndex": 256,
-    "itemId": 24777,
-    "itemName": "Blood shard",
-    "slotDifficulty": 5,
-    "requiresPrevious": false,
-    "exact": false,
-    "independent": false,
-    "dropRateAttempts": 1000.0
-  },
-  {
-    "activityIndex": 256,
-    "itemId": 20730,
-    "itemName": "Mist battlestaff",
-    "slotDifficulty": 7,
-    "requiresPrevious": false,
-    "exact": false,
-    "independent": false,
-    "dropRateAttempts": 30600.0
-  },
-  {
-    "activityIndex": 256,
-    "itemId": 20736,
-    "itemName": "Dust battlestaff",
+    "itemId": 33631,
+    "itemName": "Crimson kisten",
     "slotDifficulty": 6,
     "requiresPrevious": false,
     "exact": false,
     "independent": false,
-    "dropRateAttempts": 30600.0
+    "dropRateAttempts": 340.0
   },
   {
-    "activityIndex": 256,
-    "itemId": 21270,
-    "itemName": "Eternal gem",
-    "slotDifficulty": 8,
+    "activityIndex": 255,
+    "itemId": 33634,
+    "itemName": "Elder venator fang",
+    "slotDifficulty": 6,
     "requiresPrevious": false,
     "exact": false,
     "independent": false,
-    "dropRateAttempts": 107200.0
+    "dropRateAttempts": 520.0
+  },
+  {
+    "activityIndex": 255,
+    "itemId": 33663,
+    "itemName": "Venator tooth",
+    "slotDifficulty": 4,
+    "requiresPrevious": false,
+    "exact": false,
+    "independent": false,
+    "dropRateAttempts": 80.0
+  },
+  {
+    "activityIndex": 255,
+    "itemId": 33661,
+    "itemName": "Venator fang",
+    "slotDifficulty": 4,
+    "requiresPrevious": false,
+    "exact": false,
+    "independent": false,
+    "dropRateAttempts": 80.0
   },
   {
     "activityIndex": 256,
@@ -25227,7 +25287,87 @@
     "requiresPrevious": false,
     "exact": false,
     "independent": false,
-    "dropRateAttempts": 107200.0
+    "dropRateAttempts": 80400.0
+  },
+  {
+    "activityIndex": 256,
+    "itemId": 21270,
+    "itemName": "Eternal gem",
+    "slotDifficulty": 8,
+    "requiresPrevious": false,
+    "exact": false,
+    "independent": false,
+    "dropRateAttempts": 80400.0
+  },
+  {
+    "activityIndex": 256,
+    "itemId": 20736,
+    "itemName": "Dust battlestaff",
+    "slotDifficulty": 6,
+    "requiresPrevious": false,
+    "exact": false,
+    "independent": false,
+    "dropRateAttempts": 26800.0
+  },
+  {
+    "activityIndex": 256,
+    "itemId": 20730,
+    "itemName": "Mist battlestaff",
+    "slotDifficulty": 7,
+    "requiresPrevious": false,
+    "exact": false,
+    "independent": false,
+    "dropRateAttempts": 26800.0
+  },
+  {
+    "activityIndex": 256,
+    "itemId": 24777,
+    "itemName": "Blood shard",
+    "slotDifficulty": 6,
+    "requiresPrevious": false,
+    "exact": false,
+    "independent": false,
+    "dropRateAttempts": 401.0
+  },
+  {
+    "activityIndex": 256,
+    "itemId": 33663,
+    "itemName": "Venator tooth",
+    "slotDifficulty": 4,
+    "requiresPrevious": false,
+    "exact": false,
+    "independent": false,
+    "dropRateAttempts": 19.0
+  },
+  {
+    "activityIndex": 256,
+    "itemId": 33661,
+    "itemName": "Venator fang",
+    "slotDifficulty": 4,
+    "requiresPrevious": false,
+    "exact": false,
+    "independent": false,
+    "dropRateAttempts": 19.0
+  },
+  {
+    "activityIndex": 256,
+    "itemId": 2366,
+    "itemName": "Shield left half",
+    "slotDifficulty": 5,
+    "requiresPrevious": false,
+    "exact": false,
+    "independent": false,
+    "dropRateAttempts": 31931.0
+  },
+  {
+    "activityIndex": 256,
+    "itemId": 1249,
+    "itemName": "Dragon spear",
+    "slotDifficulty": 5,
+    "requiresPrevious": false,
+    "exact": false,
+    "independent": false,
+    "dropRateAttempts": 42575.0
   },
   {
     "activityIndex": 257,
@@ -25235,35 +25375,45 @@
     "itemName": "Jeweller's chisel",
     "slotDifficulty": 4,
     "requiresPrevious": false,
-    "exact": true,
+    "exact": false,
     "independent": false,
-    "dropRateAttempts": 315.0
+    "dropRateAttempts": 300.0
   },
   {
     "activityIndex": 258,
     "itemId": 34040,
-    "itemName": "Mr mcgroot",
-    "slotDifficulty": 8,
+    "itemName": "Mr McGroot",
+    "slotDifficulty": 6,
     "requiresPrevious": false,
-    "exact": false,
+    "exact": true,
     "independent": true,
-    "dropRateAttempts": 36000.0
+    "dropRateAttempts": 37525.0
   },
   {
     "activityIndex": 259,
-    "itemId": 21726,
-    "itemName": "Granite dust",
-    "slotDifficulty": 1,
+    "itemId": 34042,
+    "itemName": "Aggy",
+    "slotDifficulty": 6,
     "requiresPrevious": false,
-    "exact": true,
+    "exact": false,
     "independent": false,
-    "dropRateAttempts": 1.0
+    "dropRateAttempts": 2000.0
+  },
+  {
+    "activityIndex": 259,
+    "itemId": 34027,
+    "itemName": "Hallowfell",
+    "slotDifficulty": 5,
+    "requiresPrevious": false,
+    "exact": false,
+    "independent": false,
+    "dropRateAttempts": 127.0
   },
   {
     "activityIndex": 259,
     "itemId": 34033,
     "itemName": "Ardeaglais teleport",
-    "slotDifficulty": 2,
+    "slotDifficulty": 4,
     "requiresPrevious": false,
     "exact": false,
     "independent": false,
@@ -25271,19 +25421,19 @@
   },
   {
     "activityIndex": 259,
-    "itemId": 34027,
-    "itemName": "Hallowfell",
-    "slotDifficulty": 3,
+    "itemId": 21726,
+    "itemName": "Granite dust",
+    "slotDifficulty": 4,
     "requiresPrevious": false,
-    "exact": false,
+    "exact": true,
     "independent": false,
-    "dropRateAttempts": 128.0
+    "dropRateAttempts": 1.0
   },
   {
     "activityIndex": 259,
     "itemId": 34030,
-    "itemName": "Jar of light",
-    "slotDifficulty": 5,
+    "itemName": "Jar of Light",
+    "slotDifficulty": 6,
     "requiresPrevious": false,
     "exact": false,
     "independent": false,
@@ -25291,33 +25441,33 @@
   },
   {
     "activityIndex": 259,
-    "itemId": 34042,
-    "itemName": "Aggy",
-    "slotDifficulty": 7,
-    "requiresPrevious": false,
-    "exact": false,
-    "independent": true,
-    "dropRateAttempts": 2000.0
-  },
-  {
-    "activityIndex": 176,
-    "itemId": 34401,
-    "itemName": "Necklace of fangs",
-    "slotDifficulty": 4,
+    "itemId": 2366,
+    "itemName": "Shield left half",
+    "slotDifficulty": 5,
     "requiresPrevious": false,
     "exact": false,
     "independent": false,
-    "dropRateAttempts": 128.0
+    "dropRateAttempts": 20269.0
   },
   {
-    "activityIndex": 198,
-    "itemId": 34422,
-    "itemName": "Fire ruby",
+    "activityIndex": 259,
+    "itemId": 1249,
+    "itemName": "Dragon spear",
+    "slotDifficulty": 5,
+    "requiresPrevious": false,
+    "exact": false,
+    "independent": false,
+    "dropRateAttempts": 27025.0
+  },
+  {
+    "activityIndex": 260,
+    "itemId": 7416,
+    "itemName": "Mole claw",
     "slotDifficulty": 3,
     "requiresPrevious": false,
     "exact": false,
     "independent": false,
-    "dropRateAttempts": 64.0
+    "dropRateAttempts": 128.0
   },
   {
     "activityIndex": 260,
@@ -25330,6 +25480,26 @@
     "dropRateAttempts": 64.0
   },
   {
+    "activityIndex": 260,
+    "itemId": 2366,
+    "itemName": "Shield left half",
+    "slotDifficulty": 5,
+    "requiresPrevious": false,
+    "exact": false,
+    "independent": false,
+    "dropRateAttempts": 74898.0
+  },
+  {
+    "activityIndex": 260,
+    "itemId": 1249,
+    "itemName": "Dragon spear",
+    "slotDifficulty": 5,
+    "requiresPrevious": false,
+    "exact": false,
+    "independent": false,
+    "dropRateAttempts": 99864.0
+  },
+  {
     "activityIndex": 261,
     "itemId": 34410,
     "itemName": "Water sapphire",
@@ -25338,6 +25508,26 @@
     "exact": false,
     "independent": false,
     "dropRateAttempts": 64.0
+  },
+  {
+    "activityIndex": 261,
+    "itemId": 2366,
+    "itemName": "Shield left half",
+    "slotDifficulty": 5,
+    "requiresPrevious": false,
+    "exact": false,
+    "independent": false,
+    "dropRateAttempts": 524288.0
+  },
+  {
+    "activityIndex": 261,
+    "itemId": 1249,
+    "itemName": "Dragon spear",
+    "slotDifficulty": 5,
+    "requiresPrevious": false,
+    "exact": false,
+    "independent": false,
+    "dropRateAttempts": 699051.0
   },
   {
     "activityIndex": 262,
@@ -25350,14 +25540,34 @@
     "dropRateAttempts": 64.0
   },
   {
+    "activityIndex": 262,
+    "itemId": 2366,
+    "itemName": "Shield left half",
+    "slotDifficulty": 5,
+    "requiresPrevious": false,
+    "exact": false,
+    "independent": false,
+    "dropRateAttempts": 113869.0
+  },
+  {
+    "activityIndex": 262,
+    "itemId": 1249,
+    "itemName": "Dragon spear",
+    "slotDifficulty": 5,
+    "requiresPrevious": false,
+    "exact": false,
+    "independent": false,
+    "dropRateAttempts": 151825.0
+  },
+  {
     "activityIndex": 263,
     "itemId": 34646,
     "itemName": "Orion",
     "slotDifficulty": 8,
     "requiresPrevious": false,
     "exact": false,
-    "independent": true,
-    "dropRateAttempts": 770.55
+    "independent": false,
+    "dropRateAttempts": 750.0
   },
   {
     "activityIndex": 263,
@@ -25367,7 +25577,7 @@
     "requiresPrevious": false,
     "exact": false,
     "independent": false,
-    "dropRateAttempts": 562.5
+    "dropRateAttempts": 563.0
   },
   {
     "activityIndex": 263,
@@ -25377,27 +25587,27 @@
     "requiresPrevious": false,
     "exact": false,
     "independent": false,
-    "dropRateAttempts": 281.25
+    "dropRateAttempts": 281.0
   },
   {
     "activityIndex": 263,
     "itemId": 34727,
     "itemName": "Zorya's tome (uncharged)",
-    "slotDifficulty": 7,
+    "slotDifficulty": 6,
     "requiresPrevious": false,
     "exact": false,
     "independent": false,
-    "dropRateAttempts": 140.625
+    "dropRateAttempts": 141.0
   },
   {
     "activityIndex": 263,
     "itemId": 34719,
     "itemName": "Rondache",
-    "slotDifficulty": 7,
+    "slotDifficulty": 6,
     "requiresPrevious": false,
     "exact": false,
     "independent": false,
-    "dropRateAttempts": 112.5
+    "dropRateAttempts": 113.0
   },
   {
     "activityIndex": 263,
@@ -25407,7 +25617,7 @@
     "requiresPrevious": false,
     "exact": false,
     "independent": false,
-    "dropRateAttempts": 187.5
+    "dropRateAttempts": 188.0
   },
   {
     "activityIndex": 263,
@@ -25415,59 +25625,59 @@
     "itemName": "Fragment of whispering wind",
     "slotDifficulty": 6,
     "requiresPrevious": false,
-    "exact": true,
-    "independent": false,
-    "dropRateAttempts": 14.38
+    "exact": false,
+    "independent": true,
+    "dropRateAttempts": 14.0
   },
   {
     "activityIndex": 263,
     "itemId": 34677,
     "itemName": "Fragment of burning fire",
     "slotDifficulty": 6,
-    "requiresPrevious": true,
-    "exact": true,
-    "independent": false,
-    "dropRateAttempts": 14.38
+    "requiresPrevious": false,
+    "exact": false,
+    "independent": true,
+    "dropRateAttempts": 14.0
   },
   {
     "activityIndex": 263,
     "itemId": 34673,
     "itemName": "Fragment of deep water",
     "slotDifficulty": 6,
-    "requiresPrevious": true,
-    "exact": true,
-    "independent": false,
-    "dropRateAttempts": 14.38
+    "requiresPrevious": false,
+    "exact": false,
+    "independent": true,
+    "dropRateAttempts": 14.0
   },
   {
     "activityIndex": 263,
     "itemId": 34671,
     "itemName": "Fragment of living earth",
     "slotDifficulty": 6,
-    "requiresPrevious": true,
-    "exact": true,
-    "independent": false,
-    "dropRateAttempts": 14.38
+    "requiresPrevious": false,
+    "exact": false,
+    "independent": true,
+    "dropRateAttempts": 14.0
   },
   {
     "activityIndex": 263,
     "itemId": 34669,
     "itemName": "Ascension shards",
-    "slotDifficulty": 3,
+    "slotDifficulty": 4,
     "requiresPrevious": false,
     "exact": false,
-    "independent": true,
-    "dropRateAttempts": 2.44
+    "independent": false,
+    "dropRateAttempts": 2.0
   },
   {
     "activityIndex": 263,
     "itemId": 34722,
     "itemName": "Archivist's folio (inert)",
-    "slotDifficulty": 5,
+    "slotDifficulty": 6,
     "requiresPrevious": false,
     "exact": false,
-    "independent": true,
-    "dropRateAttempts": 15.41
+    "independent": false,
+    "dropRateAttempts": 15.0
   },
   {
     "activityIndex": 263,
@@ -25523,37 +25733,37 @@
     "activityIndex": 264,
     "itemId": 34669,
     "itemName": "Ascension shards",
-    "slotDifficulty": 1,
+    "slotDifficulty": 4,
     "requiresPrevious": false,
-    "exact": false,
+    "exact": true,
     "independent": false,
     "dropRateAttempts": 1.0
   },
   {
     "activityIndex": 265,
-    "itemId": 35033,
-    "itemName": "Sunken treasure",
-    "slotDifficulty": 1,
+    "itemId": 20659,
+    "itemName": "Giant Squirrel",
+    "slotDifficulty": 8,
     "requiresPrevious": false,
     "exact": false,
-    "independent": true,
-    "dropRateAttempts": 1.0
+    "independent": false,
+    "dropRateAttempts": 5175.0
   },
   {
     "activityIndex": 265,
-    "itemId": 35031,
-    "itemName": "Ghostly sail fabric",
-    "slotDifficulty": 1,
+    "itemId": 35033,
+    "itemName": "Sunken treasure",
+    "slotDifficulty": 4,
     "requiresPrevious": false,
-    "exact": false,
-    "independent": true,
+    "exact": true,
+    "independent": false,
     "dropRateAttempts": 1.0
   },
   {
     "activityIndex": 265,
     "itemId": 35027,
     "itemName": "Fremennik graceful ornament kit",
-    "slotDifficulty": 6,
+    "slotDifficulty": 4,
     "requiresPrevious": false,
     "exact": false,
     "independent": false,
@@ -25563,10 +25773,20 @@
     "activityIndex": 265,
     "itemId": 35029,
     "itemName": "Fremennik sail fabric",
-    "slotDifficulty": 6,
+    "slotDifficulty": 5,
     "requiresPrevious": false,
     "exact": false,
     "independent": false,
     "dropRateAttempts": 200.0
+  },
+  {
+    "activityIndex": 265,
+    "itemId": 35031,
+    "itemName": "Ghostly sail fabric",
+    "slotDifficulty": 4,
+    "requiresPrevious": false,
+    "exact": true,
+    "independent": true,
+    "dropRateAttempts": 1.0
   }
 ]

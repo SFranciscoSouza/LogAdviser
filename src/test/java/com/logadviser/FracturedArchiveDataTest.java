@@ -17,13 +17,12 @@ import static org.junit.Assert.assertTrue;
 /**
  * Pins the data for The Fractured Archive (20 October 2026, activities 263-264).
  * <p>
- * The raid is timed at a trio running 3 completions/hour. At that scale a player's personal
- * unique rate is 1/37.5 per raid, so the five purples are the usual shared-table ("neither")
- * bucket whose reciprocals add back up to 1/37.5. Everything else rolls on the standard chest,
- * which only appears when no unique did, so the wiki rates are divided by 1 - 1/37.5 = 0.973333.
- * The four elemental fragments are 1/14 for a fragment the player does not own yet, so they chain
- * off one another like the Sinhaza shrouds rather than combining. Ascension shards also come from
- * mining ascension rocks, timed at 5 seconds per shard.
+ * Values follow the source spreadsheet (Collection Log Adviser, 16 Nov 2026 update). The raid is
+ * timed at a trio running 4 completions/hour (15 minutes a raid). At that scale a player's
+ * personal unique rate is about 1/37.5 per raid, so the five purples are the usual shared-table
+ * ("neither") bucket whose reciprocals add back up to roughly 1/37.5; the sheet rounds each rate
+ * to whole raids. The four elemental fragments are independent 1/14 rolls. Ascension shards also
+ * come from mining ascension shards, timed at 120 shards/hour.
  */
 public class FracturedArchiveDataTest
 {
@@ -33,8 +32,8 @@ public class FracturedArchiveDataTest
 
 	/** Personal unique rate for a trio: one raid in 37.5 ends in a purple for a given player. */
 	private static final double TRIO_UNIQUE_RATE = 37.5;
-	/** Raids per hour for the trio the raid is timed against. */
-	private static final double RAIDS_PER_HOUR = 3.0;
+	/** Raids per hour for the trio the raid is timed against (15 minutes a raid). */
+	private static final double RAIDS_PER_HOUR = 4.0;
 
 	private StaticData data;
 	private AdviserEngine engine;
@@ -49,10 +48,10 @@ public class FracturedArchiveDataTest
 	}
 
 	@Test
-	public void miningAscensionRocksIsFiveSecondsPerShard()
+	public void miningAscensionShardsIsThirtySecondsPerShard()
 	{
 		RankedActivity r = find(ASCENSION_ROCKS);
-		assertEquals(1.0 / 720.0, r.getTimeToNextSlotHours(), 1e-9);
+		assertEquals(1.0 / 120.0, r.getTimeToNextSlotHours(), 1e-9);
 		assertEquals(ASCENSION_SHARDS, r.getDisplayItem().getItemId());
 		assertEquals(1, r.getSlotsTotal());
 	}
@@ -61,8 +60,11 @@ public class FracturedArchiveDataTest
 	public void theTrioRaidIsRankedOnItsFastestSlot()
 	{
 		RankedActivity r = find(FRACTURED_ARCHIVE);
-		// Ascension shards are 55/330 over three standard-chest rolls, the quickest slot by far.
-		assertEquals(2.44 / RAIDS_PER_HOUR, r.getTimeToNextSlotHours(), 1e-9);
+		// Ascension shards (1/2) dominate the shared "neither" table, which also holds the purples,
+		// the pet and the folio; together they beat the 1/14 fragments and the tier-1 record.
+		double neither = 1.0 / (1.0 / 750.0 + 1.0 / 563.0 + 1.0 / 281.0 + 1.0 / 141.0 + 1.0 / 113.0
+			+ 1.0 / 188.0 + 1.0 / 2.0 + 1.0 / 15.0);
+		assertEquals(neither / RAIDS_PER_HOUR, r.getTimeToNextSlotHours(), 1e-9);
 		assertEquals(ASCENSION_SHARDS, r.getDisplayItem().getItemId());
 		assertEquals("the log entry has seventeen items", 17,
 			engine.visibleItemsForActivity(FRACTURED_ARCHIVE).size());
@@ -81,7 +83,8 @@ public class FracturedArchiveDataTest
 				it.isExact() || it.isIndependent());
 			sumInverse += 1.0 / it.getDropRateAttempts();
 		}
-		assertEquals(TRIO_UNIQUE_RATE, 1.0 / sumInverse, 1e-6);
+		// The sheet rounds each purple to whole raids, so the sum lands within a fraction of a raid.
+		assertEquals(TRIO_UNIQUE_RATE, 1.0 / sumInverse, 0.2);
 	}
 
 	@Test
@@ -93,12 +96,16 @@ public class FracturedArchiveDataTest
 	}
 
 	@Test
-	public void elementalFragmentsChainBecauseDuplicatesAreAvoided()
+	public void elementalFragmentsAreIndependentOneInFourteenRolls()
 	{
-		// 1/14 for a fragment you don't own, so each one costs the same 14 raids in turn.
-		double perFragment = 14.38;
-		assertChain(new int[]{34675, 34677, 34673, 34671},
-			new double[]{perFragment, perFragment, perFragment, perFragment}, 1e-9);
+		for (int itemId : new int[]{34675, 34677, 34673, 34671})
+		{
+			ActivityItem it = item(itemId);
+			assertTrue("fragments roll independently of the chest table", it.isIndependent());
+			assertFalse(it.isExact());
+			assertFalse(it.isRequiresPrevious());
+			assertEquals(14.0, it.getDropRateAttempts(), 1e-9);
+		}
 	}
 
 	/**

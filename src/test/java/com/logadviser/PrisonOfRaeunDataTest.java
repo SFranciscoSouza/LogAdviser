@@ -11,15 +11,15 @@ import org.junit.Before;
 import org.junit.Test;
 
 import static org.junit.Assert.assertEquals;
-import static org.junit.Assert.assertTrue;
 
 /**
- * Pins the data for Prison of Raeun (activity 265, gated on The Graveyard).
+ * Pins the data for running laps of the Prison of Ræun agility course (activity 265, gated on
+ * The Graveyard).
  * <p>
- * A run takes 1:50, so 3600 / 110 = 32.73 runs per hour. Sunken treasure and Ghostly sail fabric
- * are guaranteed, so they sit in the independent bucket (one run each) rather than the combining
- * bucket, where two 1/1 items would claim two slots in half a run. The Fremennik graceful ornament
- * kit (1/36) and Fremennik sail fabric (1/200) use the official rates.
+ * Values follow the source spreadsheet (9 Dec 2026 update): 33 laps per hour on the faster
+ * version of the course. Sunken treasure is a guaranteed exact drop and Ghostly sail fabric a
+ * guaranteed exact-and-independent one, so each takes one lap. The Fremennik graceful ornament kit
+ * (1/36), Fremennik sail fabric (1/200) and the Giant squirrel (1/5175) share the combining bucket.
  */
 public class PrisonOfRaeunDataTest
 {
@@ -28,7 +28,8 @@ public class PrisonOfRaeunDataTest
 	private static final int GHOSTLY_SAIL_FABRIC = 35031;
 	private static final int FREMENNIK_GRACEFUL_KIT = 35027;
 	private static final int FREMENNIK_SAIL_FABRIC = 35029;
-	private static final double RUNS_PER_HOUR = 32.73;
+	private static final int GIANT_SQUIRREL = 20659;
+	private static final double LAPS_PER_HOUR = 33.0;
 
 	private StaticData data;
 	private AdviserEngine engine;
@@ -42,48 +43,48 @@ public class PrisonOfRaeunDataTest
 	}
 
 	@Test
-	public void aGuaranteedSlotTakesOneRun()
+	public void aGuaranteedSlotTakesOneLap()
 	{
 		RankedActivity r = find();
-		assertEquals(1.0 / RUNS_PER_HOUR, r.getTimeToNextSlotHours(), 1e-9);
-		assertEquals("the activity covers four slots", 4, r.getSlotsTotal());
+		assertEquals(1.0 / LAPS_PER_HOUR, r.getTimeToNextSlotHours(), 1e-9);
+		assertEquals("the activity covers five slots", 5, r.getSlotsTotal());
 	}
 
 	@Test
-	public void secondGuaranteedSlotStillTakesOneRun()
+	public void secondGuaranteedSlotStillTakesOneLap()
 	{
 		engine.markObtained(SUNKEN_TREASURE);
 		RankedActivity r = find();
-		assertEquals(1.0 / RUNS_PER_HOUR, r.getTimeToNextSlotHours(), 1e-9);
+		assertEquals(1.0 / LAPS_PER_HOUR, r.getTimeToNextSlotHours(), 1e-9);
 		assertEquals(GHOSTLY_SAIL_FABRIC, r.getDisplayItem().getItemId());
 	}
 
 	@Test
-	public void kitAndSailFabricCombineToAboutThirtyRuns()
+	public void kitSailFabricAndSquirrelCombine()
 	{
 		engine.markObtained(SUNKEN_TREASURE);
 		engine.markObtained(GHOSTLY_SAIL_FABRIC);
-		// Official rates: kit 1/36, Fremennik sail fabric 1/200. They share the combining
-		// bucket, so the next of the two is 1 / (1/36 + 1/200) = 1800/59 = 30.51 runs away.
+		double combined = 1.0 / (1.0 / 36.0 + 1.0 / 200.0 + 1.0 / 5175.0);
 		RankedActivity r = find();
-		assertEquals((1800.0 / 59.0) / RUNS_PER_HOUR, r.getTimeToNextSlotHours(), 1e-9);
+		assertEquals(combined / LAPS_PER_HOUR, r.getTimeToNextSlotHours(), 1e-9);
 		assertEquals(FREMENNIK_GRACEFUL_KIT, r.getDisplayItem().getItemId());
 	}
 
 	@Test
-	public void lastSlotIsTheSailFabricAtOneInTwoHundred()
+	public void sailFabricAndSquirrelRemainAfterTheKit()
 	{
 		engine.markObtained(SUNKEN_TREASURE);
 		engine.markObtained(GHOSTLY_SAIL_FABRIC);
 		engine.markObtained(FREMENNIK_GRACEFUL_KIT);
-		assertEquals(200.0 / RUNS_PER_HOUR, find().getTimeToNextSlotHours(), 1e-9);
+		double combined = 1.0 / (1.0 / 200.0 + 1.0 / 5175.0);
+		assertEquals(combined / LAPS_PER_HOUR, find().getTimeToNextSlotHours(), 1e-9);
 	}
 
 	@Test
 	public void newSlotNamesResolveFromTheClogChatString()
 	{
 		for (int id : new HashSet<>(Arrays.asList(SUNKEN_TREASURE, GHOSTLY_SAIL_FABRIC,
-			FREMENNIK_GRACEFUL_KIT, FREMENNIK_SAIL_FABRIC)))
+			FREMENNIK_GRACEFUL_KIT, FREMENNIK_SAIL_FABRIC, GIANT_SQUIRREL)))
 		{
 			String name = data.slotsByItemId().get(id).getSlotName().toLowerCase();
 			assertEquals(Integer.valueOf(id), data.itemIdsByName().get(name));
@@ -99,6 +100,6 @@ public class PrisonOfRaeunDataTest
 				return r;
 			}
 		}
-		throw new AssertionError("Prison of Raeun not in ranking");
+		throw new AssertionError("Prison of Ræun not in ranking");
 	}
 }

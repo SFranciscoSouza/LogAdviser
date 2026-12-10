@@ -2,12 +2,12 @@
   {
     "itemId": 1249,
     "slotName": "Dragon spear",
-    "activityCount": 78
+    "activityCount": 83
   },
   {
     "itemId": 2366,
     "slotName": "Shield left half",
-    "activityCount": 80
+    "activityCount": 85
   },
   {
     "itemId": 2577,
@@ -21,7 +21,7 @@
   },
   {
     "itemId": 2581,
-    "slotName": "Robin hood hat",
+    "slotName": "Robin Hood hat",
     "activityCount": 1
   },
   {
@@ -1337,7 +1337,7 @@
   {
     "itemId": 7416,
     "slotName": "Mole claw",
-    "activityCount": 1
+    "activityCount": 2
   },
   {
     "itemId": 7418,
@@ -1806,62 +1806,62 @@
   },
   {
     "itemId": 10330,
-    "slotName": "3rd age range top",
+    "slotName": "3rd Age range top",
     "activityCount": 3
   },
   {
     "itemId": 10332,
-    "slotName": "3rd age range legs",
+    "slotName": "3rd Age range legs",
     "activityCount": 3
   },
   {
     "itemId": 10334,
-    "slotName": "3rd age range coif",
+    "slotName": "3rd Age range coif",
     "activityCount": 3
   },
   {
     "itemId": 10336,
-    "slotName": "3rd age vambraces",
+    "slotName": "3rd Age vambraces",
     "activityCount": 3
   },
   {
     "itemId": 10338,
-    "slotName": "3rd age robe top",
+    "slotName": "3rd Age robe top",
     "activityCount": 3
   },
   {
     "itemId": 10340,
-    "slotName": "3rd age robe",
+    "slotName": "3rd Age robe",
     "activityCount": 3
   },
   {
     "itemId": 10342,
-    "slotName": "3rd age mage hat",
+    "slotName": "3rd Age mage hat",
     "activityCount": 3
   },
   {
     "itemId": 10344,
-    "slotName": "3rd age amulet",
+    "slotName": "3rd Age amulet",
     "activityCount": 3
   },
   {
     "itemId": 10346,
-    "slotName": "3rd age platelegs",
+    "slotName": "3rd Age platelegs",
     "activityCount": 3
   },
   {
     "itemId": 10348,
-    "slotName": "3rd age platebody",
+    "slotName": "3rd Age platebody",
     "activityCount": 3
   },
   {
     "itemId": 10350,
-    "slotName": "3rd age full helmet",
+    "slotName": "3rd Age full helmet",
     "activityCount": 3
   },
   {
     "itemId": 10352,
-    "slotName": "3rd age kiteshield",
+    "slotName": "3rd Age kiteshield",
     "activityCount": 3
   },
   {
@@ -2421,7 +2421,7 @@
   },
   {
     "itemId": 11791,
-    "slotName": "Staff of the dead",
+    "slotName": "Staff of the Dead",
     "activityCount": 1
   },
   {
@@ -2506,7 +2506,7 @@
   },
   {
     "itemId": 11849,
-    "slotName": "Mark of grace",
+    "slotName": "Mark of Grace",
     "activityCount": 1
   },
   {
@@ -2601,7 +2601,7 @@
   },
   {
     "itemId": 11905,
-    "slotName": "Trident of the seas (full)",
+    "slotName": "Trident of the Seas (full)",
     "activityCount": 1
   },
   {
@@ -2676,7 +2676,7 @@
   },
   {
     "itemId": 12007,
-    "slotName": "Jar of dirt",
+    "slotName": "Jar of Dirt",
     "activityCount": 1
   },
   {
@@ -3266,17 +3266,17 @@
   },
   {
     "itemId": 12422,
-    "slotName": "3rd age wand",
+    "slotName": "3rd Age wand",
     "activityCount": 2
   },
   {
     "itemId": 12424,
-    "slotName": "3rd age bow",
+    "slotName": "3rd Age bow",
     "activityCount": 2
   },
   {
     "itemId": 12426,
-    "slotName": "3rd age longsword",
+    "slotName": "3rd Age longsword",
     "activityCount": 2
   },
   {
@@ -3296,7 +3296,7 @@
   },
   {
     "itemId": 12437,
-    "slotName": "3rd age cloak",
+    "slotName": "3rd Age cloak",
     "activityCount": 2
   },
   {
@@ -3656,67 +3656,67 @@
   },
   {
     "itemId": 12643,
-    "slotName": "Pet dagannoth supreme",
+    "slotName": "Pet Dagannoth Supreme",
     "activityCount": 1
   },
   {
     "itemId": 12644,
-    "slotName": "Pet dagannoth prime",
+    "slotName": "Pet Dagannoth Prime",
     "activityCount": 1
   },
   {
     "itemId": 12645,
-    "slotName": "Pet dagannoth rex",
+    "slotName": "Pet Dagannoth Rex",
     "activityCount": 1
   },
   {
     "itemId": 12646,
-    "slotName": "Baby mole",
+    "slotName": "Baby Mole",
     "activityCount": 1
   },
   {
     "itemId": 12647,
-    "slotName": "Kalphite princess",
+    "slotName": "Kalphite Princess",
     "activityCount": 1
   },
   {
     "itemId": 12648,
-    "slotName": "Pet smoke devil",
+    "slotName": "Pet Smoke Devil",
     "activityCount": 1
   },
   {
     "itemId": 12649,
-    "slotName": "Pet kree'arra",
+    "slotName": "Pet Kree'arra",
     "activityCount": 1
   },
   {
     "itemId": 12650,
-    "slotName": "Pet general graardor",
+    "slotName": "Pet General Graardor",
     "activityCount": 1
   },
   {
     "itemId": 12651,
-    "slotName": "Pet zilyana",
+    "slotName": "Pet Zilyana",
     "activityCount": 1
   },
   {
     "itemId": 12652,
-    "slotName": "Pet k'ril tsutsaroth",
+    "slotName": "Pet K'ril Tsutsaroth",
     "activityCount": 1
   },
   {
     "itemId": 12653,
-    "slotName": "Prince black dragon",
+    "slotName": "Prince Black Dragon",
     "activityCount": 1
   },
   {
     "itemId": 12655,
-    "slotName": "Pet kraken",
+    "slotName": "Pet Kraken",
     "activityCount": 1
   },
   {
     "itemId": 12703,
-    "slotName": "Pet penance queen",
+    "slotName": "Pet Penance Queen",
     "activityCount": 1
   },
   {
@@ -3801,17 +3801,17 @@
   },
   {
     "itemId": 12851,
-    "slotName": "Amulet of the damned (full)",
+    "slotName": "Amulet of the Damned (full)",
     "activityCount": 1
   },
   {
     "itemId": 12885,
-    "slotName": "Jar of sand",
+    "slotName": "Jar of Sand",
     "activityCount": 1
   },
   {
     "itemId": 12921,
-    "slotName": "Pet snakeling",
+    "slotName": "Pet Snakeling",
     "activityCount": 1
   },
   {
@@ -3836,7 +3836,7 @@
   },
   {
     "itemId": 12936,
-    "slotName": "Jar of swamp",
+    "slotName": "Jar of Swamp",
     "activityCount": 1
   },
   {
@@ -3896,7 +3896,7 @@
   },
   {
     "itemId": 13225,
-    "slotName": "Tzrek-jad",
+    "slotName": "TzRek-Jad",
     "activityCount": 1
   },
   {
@@ -3926,7 +3926,7 @@
   },
   {
     "itemId": 13245,
-    "slotName": "Jar of souls",
+    "slotName": "Jar of Souls",
     "activityCount": 1
   },
   {
@@ -3991,7 +3991,7 @@
   },
   {
     "itemId": 13277,
-    "slotName": "Jar of miasma",
+    "slotName": "Jar of Miasma",
     "activityCount": 1
   },
   {
@@ -4241,7 +4241,7 @@
   },
   {
     "itemId": 19701,
-    "slotName": "Jar of darkness",
+    "slotName": "Jar of Darkness",
     "activityCount": 1
   },
   {
@@ -4416,12 +4416,12 @@
   },
   {
     "itemId": 20011,
-    "slotName": "3rd age axe",
+    "slotName": "3rd Age axe",
     "activityCount": 2
   },
   {
     "itemId": 20014,
-    "slotName": "3rd age pickaxe",
+    "slotName": "3rd Age pickaxe",
     "activityCount": 2
   },
   {
@@ -4896,8 +4896,8 @@
   },
   {
     "itemId": 20659,
-    "slotName": "Giant squirrel",
-    "activityCount": 1
+    "slotName": "Giant Squirrel",
+    "activityCount": 5
   },
   {
     "itemId": 20661,
@@ -4946,7 +4946,7 @@
   },
   {
     "itemId": 20716,
-    "slotName": "Tome of fire (empty)",
+    "slotName": "Tome of Fire (empty)",
     "activityCount": 1
   },
   {
@@ -5126,7 +5126,7 @@
   },
   {
     "itemId": 21291,
-    "slotName": "Jal-nib-rek",
+    "slotName": "Jal-Nib-Rek",
     "activityCount": 1
   },
   {
@@ -5286,7 +5286,7 @@
   },
   {
     "itemId": 21745,
-    "slotName": "Jar of stone",
+    "slotName": "Jar of Stone",
     "activityCount": 1
   },
   {
@@ -5366,7 +5366,7 @@
   },
   {
     "itemId": 22106,
-    "slotName": "Jar of decay",
+    "slotName": "Jar of Decay",
     "activityCount": 1
   },
   {
@@ -5476,7 +5476,7 @@
   },
   {
     "itemId": 22473,
-    "slotName": "Lil' zik",
+    "slotName": "Lil' Zik",
     "activityCount": 2
   },
   {
@@ -5491,7 +5491,7 @@
   },
   {
     "itemId": 22486,
-    "slotName": "Scythe of vitur (uncharged)",
+    "slotName": "Scythe of Vitur (uncharged)",
     "activityCount": 2
   },
   {
@@ -5541,7 +5541,7 @@
   },
   {
     "itemId": 22746,
-    "slotName": "Ikkle hydra",
+    "slotName": "Ikkle Hydra",
     "activityCount": 1
   },
   {
@@ -5671,7 +5671,7 @@
   },
   {
     "itemId": 23064,
-    "slotName": "Jar of chemicals",
+    "slotName": "Jar of Chemicals",
     "activityCount": 1
   },
   {
@@ -5681,7 +5681,7 @@
   },
   {
     "itemId": 23185,
-    "slotName": "Ring of 3rd age",
+    "slotName": "Ring of 3rd Age",
     "activityCount": 2
   },
   {
@@ -5766,7 +5766,7 @@
   },
   {
     "itemId": 23242,
-    "slotName": "3rd age plateskirt",
+    "slotName": "3rd Age plateskirt",
     "activityCount": 3
   },
   {
@@ -5896,37 +5896,37 @@
   },
   {
     "itemId": 23321,
-    "slotName": "Rune scimitar ornament kit (guthix)",
+    "slotName": "Rune scimitar ornament kit (Guthix)",
     "activityCount": 1
   },
   {
     "itemId": 23324,
-    "slotName": "Rune scimitar ornament kit (saradomin)",
+    "slotName": "Rune scimitar ornament kit (Saradomin)",
     "activityCount": 1
   },
   {
     "itemId": 23327,
-    "slotName": "Rune scimitar ornament kit (zamorak)",
+    "slotName": "Rune scimitar ornament kit (Zamorak)",
     "activityCount": 1
   },
   {
     "itemId": 23336,
-    "slotName": "3rd age druidic robe top",
+    "slotName": "3rd Age druidic robe top",
     "activityCount": 2
   },
   {
     "itemId": 23339,
-    "slotName": "3rd age druidic robe bottoms",
+    "slotName": "3rd Age druidic robe bottoms",
     "activityCount": 2
   },
   {
     "itemId": 23342,
-    "slotName": "3rd age druidic staff",
+    "slotName": "3rd Age druidic staff",
     "activityCount": 2
   },
   {
     "itemId": 23345,
-    "slotName": "3rd age druidic cloak",
+    "slotName": "3rd Age druidic cloak",
     "activityCount": 2
   },
   {
@@ -5956,7 +5956,7 @@
   },
   {
     "itemId": 23363,
-    "slotName": "Staff of bob the cat",
+    "slotName": "Staff of Bob the Cat",
     "activityCount": 1
   },
   {
@@ -6051,12 +6051,12 @@
   },
   {
     "itemId": 23522,
-    "slotName": "Mask of ranul",
+    "slotName": "Mask of Ranul",
     "activityCount": 1
   },
   {
     "itemId": 23525,
-    "slotName": "Jar of eyes",
+    "slotName": "Jar of Eyes",
     "activityCount": 1
   },
   {
@@ -6261,12 +6261,12 @@
   },
   {
     "itemId": 24491,
-    "slotName": "Little nightmare",
+    "slotName": "Little Nightmare",
     "activityCount": 2
   },
   {
     "itemId": 24495,
-    "slotName": "Jar of dreams",
+    "slotName": "Jar of Dreams",
     "activityCount": 2
   },
   {
@@ -6372,7 +6372,7 @@
   {
     "itemId": 24777,
     "slotName": "Blood shard",
-    "activityCount": 3
+    "activityCount": 2
   },
   {
     "itemId": 24844,
@@ -6411,22 +6411,22 @@
   },
   {
     "itemId": 24868,
-    "slotName": "Golden armadyl special attack",
+    "slotName": "Golden Armadyl special attack",
     "activityCount": 1
   },
   {
     "itemId": 24869,
-    "slotName": "Golden bandos special attack",
+    "slotName": "Golden Bandos special attack",
     "activityCount": 1
   },
   {
     "itemId": 24870,
-    "slotName": "Golden saradomin special attack",
+    "slotName": "Golden Saradomin special attack",
     "activityCount": 1
   },
   {
     "itemId": 24871,
-    "slotName": "Golden zamorak special attack",
+    "slotName": "Golden Zamorak special attack",
     "activityCount": 1
   },
   {
@@ -6531,7 +6531,7 @@
   },
   {
     "itemId": 25348,
-    "slotName": "Lil' creator",
+    "slotName": "Lil' Creator",
     "activityCount": 1
   },
   {
@@ -6591,12 +6591,12 @@
   },
   {
     "itemId": 25521,
-    "slotName": "Jar of spirits",
+    "slotName": "Jar of Spirits",
     "activityCount": 1
   },
   {
     "itemId": 25524,
-    "slotName": "Jar of smoke",
+    "slotName": "Jar of Smoke",
     "activityCount": 1
   },
   {
@@ -6616,7 +6616,7 @@
   },
   {
     "itemId": 25576,
-    "slotName": "Tome of water (empty)",
+    "slotName": "Tome of Water (empty)",
     "activityCount": 1
   },
   {
@@ -6961,22 +6961,22 @@
   },
   {
     "itemId": 26850,
-    "slotName": "Hat of the eye",
+    "slotName": "Hat of the Eye",
     "activityCount": 1
   },
   {
     "itemId": 26852,
-    "slotName": "Robe top of the eye",
+    "slotName": "Robe top of the Eye",
     "activityCount": 1
   },
   {
     "itemId": 26854,
-    "slotName": "Robe bottoms of the eye",
+    "slotName": "Robe bottoms of the Eye",
     "activityCount": 1
   },
   {
     "itemId": 26856,
-    "slotName": "Boots of the eye",
+    "slotName": "Boots of the Eye",
     "activityCount": 1
   },
   {
@@ -7106,22 +7106,22 @@
   },
   {
     "itemId": 27279,
-    "slotName": "Thread of elidinis",
+    "slotName": "Thread of Elidinis",
     "activityCount": 3
   },
   {
     "itemId": 27283,
-    "slotName": "Breach of the scarab",
+    "slotName": "Breach of the Scarab",
     "activityCount": 3
   },
   {
     "itemId": 27285,
-    "slotName": "Eye of the corruptor",
+    "slotName": "Eye of the Corruptor",
     "activityCount": 3
   },
   {
     "itemId": 27289,
-    "slotName": "Jewel of the sun",
+    "slotName": "Jewel of the Sun",
     "activityCount": 3
   },
   {
@@ -7141,22 +7141,22 @@
   },
   {
     "itemId": 27377,
-    "slotName": "Remnant of akkha",
+    "slotName": "Remnant of Akkha",
     "activityCount": 1
   },
   {
     "itemId": 27378,
-    "slotName": "Remnant of ba-ba",
+    "slotName": "Remnant of Ba-Ba",
     "activityCount": 1
   },
   {
     "itemId": 27379,
-    "slotName": "Remnant of kephri",
+    "slotName": "Remnant of Kephri",
     "activityCount": 1
   },
   {
     "itemId": 27380,
-    "slotName": "Remnant of zebak",
+    "slotName": "Remnant of Zebak",
     "activityCount": 1
   },
   {
@@ -7196,17 +7196,17 @@
   },
   {
     "itemId": 27667,
-    "slotName": "Claws of callisto",
+    "slotName": "Claws of Callisto",
     "activityCount": 1
   },
   {
     "itemId": 27670,
-    "slotName": "Fangs of venenatis",
+    "slotName": "Fangs of Venenatis",
     "activityCount": 1
   },
   {
     "itemId": 27673,
-    "slotName": "Skull of vet'ion",
+    "slotName": "Skull of Vet'ion",
     "activityCount": 1
   },
   {
@@ -7346,7 +7346,7 @@
   },
   {
     "itemId": 28321,
-    "slotName": "Eye of the duke",
+    "slotName": "Eye of the Duke",
     "activityCount": 1
   },
   {
@@ -7491,7 +7491,7 @@
   },
   {
     "itemId": 28960,
-    "slotName": "Smol heredit",
+    "slotName": "Smol Heredit",
     "activityCount": 1
   },
   {
@@ -7501,7 +7501,7 @@
   },
   {
     "itemId": 28988,
-    "slotName": "Blue moon spear",
+    "slotName": "Blue Moon spear",
     "activityCount": 1
   },
   {
@@ -7521,47 +7521,47 @@
   },
   {
     "itemId": 29004,
-    "slotName": "Eclipse moon chestplate",
+    "slotName": "Eclipse Moon chestplate",
     "activityCount": 1
   },
   {
     "itemId": 29007,
-    "slotName": "Eclipse moon tassets",
+    "slotName": "Eclipse Moon tassets",
     "activityCount": 1
   },
   {
     "itemId": 29010,
-    "slotName": "Eclipse moon helm",
+    "slotName": "Eclipse Moon helm",
     "activityCount": 1
   },
   {
     "itemId": 29013,
-    "slotName": "Blue moon chestplate",
+    "slotName": "Blue Moon chestplate",
     "activityCount": 1
   },
   {
     "itemId": 29016,
-    "slotName": "Blue moon tassets",
+    "slotName": "Blue Moon tassets",
     "activityCount": 1
   },
   {
     "itemId": 29019,
-    "slotName": "Blue moon helm",
+    "slotName": "Blue Moon helm",
     "activityCount": 1
   },
   {
     "itemId": 29022,
-    "slotName": "Blood moon chestplate",
+    "slotName": "Blood Moon chestplate",
     "activityCount": 1
   },
   {
     "itemId": 29025,
-    "slotName": "Blood moon tassets",
+    "slotName": "Blood Moon tassets",
     "activityCount": 1
   },
   {
     "itemId": 29028,
-    "slotName": "Blood moon helm",
+    "slotName": "Blood Moon helm",
     "activityCount": 1
   },
   {
@@ -7636,7 +7636,7 @@
   },
   {
     "itemId": 29786,
-    "slotName": "Jar of venom",
+    "slotName": "Jar of Venom",
     "activityCount": 1
   },
   {
@@ -7681,7 +7681,7 @@
   },
   {
     "itemId": 29892,
-    "slotName": "Pendant of ates (inert)",
+    "slotName": "Pendant of Ates (inert)",
     "activityCount": 1
   },
   {
@@ -7766,7 +7766,7 @@
   },
   {
     "itemId": 30066,
-    "slotName": "Tome of earth (empty)",
+    "slotName": "Tome of Earth (empty)",
     "activityCount": 1
   },
   {
@@ -7901,7 +7901,7 @@
   },
   {
     "itemId": 30893,
-    "slotName": "Jewel of amascut",
+    "slotName": "Jewel of Amascut",
     "activityCount": 3
   },
   {
@@ -8036,7 +8036,7 @@
   },
   {
     "itemId": 31115,
-    "slotName": "Eye of ayak (uncharged)",
+    "slotName": "Eye of Ayak (uncharged)",
     "activityCount": 1
   },
   {
@@ -8051,7 +8051,7 @@
   },
   {
     "itemId": 31243,
-    "slotName": "Horn of plenty (empty)",
+    "slotName": "Horn of Plenty (empty)",
     "activityCount": 1
   },
   {
@@ -8062,7 +8062,7 @@
   {
     "itemId": 31283,
     "slotName": "Soup",
-    "activityCount": 10
+    "activityCount": 18
   },
   {
     "itemId": 31285,
@@ -8146,7 +8146,7 @@
   },
   {
     "itemId": 31757,
-    "slotName": "Heart of ithell",
+    "slotName": "Heart of Ithell",
     "activityCount": 1
   },
   {
@@ -8456,7 +8456,7 @@
   },
   {
     "itemId": 32921,
-    "slotName": "Jar of feathers",
+    "slotName": "Jar of Feathers",
     "activityCount": 1
   },
   {
@@ -8541,7 +8541,7 @@
   },
   {
     "itemId": 34030,
-    "slotName": "Jar of light",
+    "slotName": "Jar of Light",
     "activityCount": 1
   },
   {
@@ -8551,7 +8551,7 @@
   },
   {
     "itemId": 34040,
-    "slotName": "Mr mcgroot",
+    "slotName": "Mr McGroot",
     "activityCount": 1
   },
   {
@@ -8561,7 +8561,7 @@
   },
   {
     "itemId": 34401,
-    "slotName": "Necklace of fangs",
+    "slotName": "Necklace of Fangs",
     "activityCount": 1
   },
   {

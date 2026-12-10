@@ -19,8 +19,7 @@ import static org.junit.Assert.assertTrue;
  * depends on — attempts / completions-per-hour, and which bucket each drop lands in — is
  * asserted here explicitly.
  * <p>
- * The Mad Angel rates are the wiki's published post-quest figures, measured by its drop-log
- * project over ~3.8M kills; the earlier estimates they replaced were noticeably off.
+ * Rates follow the source spreadsheet, which took them from the 12 Aug 2026 update blog.
  */
 public class WyrmscraigDataTest
 {
@@ -41,22 +40,21 @@ public class WyrmscraigDataTest
 	}
 
 	@Test
-	public void golemCraftingIsChiselOverFiftyEightPerHour()
+	public void golemCraftingIsChiselOverSeventyPerHour()
 	{
-		// Jeweller's chisel at 1/315, 58 golems/hour.
+		// Jeweller's chisel at 1/300, 70 golems/hour (12 Aug 2026 blog rates).
 		RankedActivity r = find(GOLEM_CRAFTING);
-		assertEquals(315.0 / 58.0, r.getTimeToNextSlotHours(), 1e-6);
+		assertEquals(300.0 / 70.0, r.getTimeToNextSlotHours(), 1e-6);
 		assertEquals(34024, r.getDisplayItem().getItemId());
 		assertEquals(1, r.getSlotsTotal());
 	}
 
 	@Test
-	public void goatHuntingIsMcgrootOverNineHundredPerHour()
+	public void goatHuntingIsMcgrootOverNineHundredSixtyPerHour()
 	{
-		// Mr mcgroot has no published rate; 36000 attempts is a placeholder standing in for
-		// roughly 40 hours at 900 catches/hour. Revisit when Jagex or the wiki publishes one.
+		// Mr McGroot at 1/37525, 960 catches/hour (12 Aug 2026 blog rates).
 		RankedActivity r = find(GOAT_HUNTING);
-		assertEquals(40.0, r.getTimeToNextSlotHours(), 1e-6);
+		assertEquals(37525.0 / 960.0, r.getTimeToNextSlotHours(), 1e-6);
 		assertEquals(34040, r.getDisplayItem().getItemId());
 		assertEquals(1, r.getSlotsTotal());
 	}
@@ -65,24 +63,25 @@ public class WyrmscraigDataTest
 	public void madAngelHeadlinesGraniteDustAsAGuaranteedDrop()
 	{
 		// Granite dust is a 100% drop, so one kill (1/60 h) is the next slot and it wins the
-		// exact bucket outright. The other four rows are slower and must not displace it.
+		// exact bucket outright. The other rows are slower and must not displace it.
 		RankedActivity r = find(MAD_ANGEL);
 		assertEquals(1.0 / 60.0, r.getTimeToNextSlotHours(), 1e-9);
 		assertEquals(21726, r.getDisplayItem().getItemId());
-		assertEquals("the log entry has five items", 5, r.getSlotsTotal());
+		assertEquals("the log entry has seven items", 7, r.getSlotsTotal());
 	}
 
 	@Test
 	public void madAngelFallsBackToTheCombinedPreRollOnceGraniteDustIsObtained()
 	{
-		// With Granite dust gone the "neither" bucket decides: the wiki's pre-roll table —
-		// Ardeaglais teleport (1/25), Hallowfell (1/128) and Jar of light (1/1000) — is a
-		// single mutually-exclusive roll, so the three combine harmonically.
+		// With Granite dust gone the "neither" bucket decides: Ardeaglais teleport (1/25),
+		// Hallowfell (1/127), Jar of light (1/1000), Aggy (1/2000) and the rare drop table's
+		// shield left half and dragon spear all combine harmonically.
 		engine.markObtained(21726);
-		double combined = 1.0 / (1.0 / 25.0 + 1.0 / 128.0 + 1.0 / 1000.0);
+		double combined = 1.0 / (1.0 / 25.0 + 1.0 / 127.0 + 1.0 / 1000.0 + 1.0 / 2000.0
+			+ 1.0 / 20269.0 + 1.0 / 27025.0);
 		RankedActivity r = find(MAD_ANGEL);
 		assertEquals(combined / 60.0, r.getTimeToNextSlotHours(), 1e-6);
-		assertEquals("four slots left once Granite dust is in", 4, r.getSlotsLeft());
+		assertEquals("six slots left once Granite dust is in", 6, r.getSlotsLeft());
 	}
 
 	@Test

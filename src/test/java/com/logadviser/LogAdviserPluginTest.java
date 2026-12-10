@@ -30,8 +30,8 @@ public class LogAdviserPluginTest
 		StaticData data = StaticDataLoader.loadAll(new Gson());
 		assert data.getActivities().size() == 265
 			: "expected 265 activities, got " + data.getActivities().size();
-		assert data.getActivityItems().size() == 2557
-			: "expected 2557 activity_map rows, got " + data.getActivityItems().size();
+		assert data.getActivityItems().size() == 2579
+			: "expected 2579 activity_map rows, got " + data.getActivityItems().size();
 		assert data.getSlots().size() == 1738
 			: "expected 1738 slot rows, got " + data.getSlots().size();
 		assert data.getF2pItemIds().size() == 101
@@ -39,10 +39,8 @@ public class LogAdviserPluginTest
 
 		// This is a data/ranking-math sanity check, not a requirements test. With no
 		// player progress everything gated would be locked, so ignore requirements here.
-		// Ascension rocks took the top spot from gryphons when the Fractured Archive
-		// landed: one shard per 5s mine beats the gryphon drop at 6s. In game both the
-		// mine (80 Mining, While Guthix Sleeps) and the raid are gated, so a genuinely
-		// fresh account still sees gryphons first.
+		// Gryphons lead at about 6s per slot. Mining ascension shards held the top spot
+		// at one shard per 5s until the sheet re-timed it to 120 shards/hour (30s).
 		AdviserEngine engineMain = new AdviserEngine(data, () -> false);
 		engineMain.setIgnoreRequirements(true);
 		engineMain.setAccountMode(AccountMode.MAIN);
@@ -50,8 +48,8 @@ public class LogAdviserPluginTest
 		assert !rankedMain.isEmpty() : "main ranking is empty";
 		String topMain = rankedMain.get(0).getActivity().getName();
 		System.out.println("Top (main, fresh log): " + topMain);
-		assert "Mining ascension rocks".equalsIgnoreCase(topMain)
-			: "expected ascension rocks at the top, got: " + topMain;
+		assert "Killing gryphons (on task)".equalsIgnoreCase(topMain)
+			: "expected gryphons at the top, got: " + topMain;
 
 		AdviserEngine engineIron = new AdviserEngine(data, () -> true);
 		engineIron.setIgnoreRequirements(true);

@@ -48,12 +48,13 @@ public class SummerSweepUpDataTest
 	}
 
 	@Test
-	public void eachNewActivityIsItsJewelAloneOverTheKillRate()
+	public void eachNewActivityIsLedByItsJewel()
 	{
-		// One slot apiece, all at 1/64, so the estimate is just 64 kills at the activity's rate.
-		assertSoleJewel(MOLANISKS, EARTH_EMERALD, 300.0);
-		assertSoleJewel(SEA_SNAKE_HATCHLINGS, WATER_SAPPHIRE, 560.0);
-		assertSoleJewel(KILLERWATTS, AIR_DIAMOND, 400.0);
+		// Each jewel is 1/64 and shares the "neither" table with the rare drop table's shield left
+		// half and dragon spear (and, for molanisks, the 1/128 mole claw).
+		assertJewelLeads(MOLANISKS, EARTH_EMERALD, 180.0, 4, 64.0, 128.0, 74898.0, 99864.0);
+		assertJewelLeads(SEA_SNAKE_HATCHLINGS, WATER_SAPPHIRE, 300.0, 3, 64.0, 524288.0, 699051.0);
+		assertJewelLeads(KILLERWATTS, AIR_DIAMOND, 250.0, 3, 64.0, 113869.0, 151825.0);
 	}
 
 	@Test
@@ -75,9 +76,9 @@ public class SummerSweepUpDataTest
 	{
 		// Leaf-bladed sword 1/500 and mystic robe bottom (light) 1/512 carried the estimate; the
 		// shield left half and dragon spear rows are rare enough to barely move it. At 1/128 the
-		// necklace is four times faster than anything already on the table.
+		// necklace (1/129 in the sheet) is about four times faster than anything already there.
 		double combined = 1.0 / (1.0 / 500.0 + 1.0 / 512.0 + 1.0 / 104858.0 + 1.0 / 139810.0
-			+ 1.0 / 128.0);
+			+ 1.0 / 129.0);
 
 		RankedActivity r = find(TUROTH);
 		assertEquals(combined / 300.0, r.getTimeToNextSlotHours(), 1e-9);
@@ -111,12 +112,18 @@ public class SummerSweepUpDataTest
 		assertEquals(Integer.valueOf(FIRE_RUBY), data.itemIdsByName().get("fire ruby"));
 	}
 
-	private void assertSoleJewel(int activityIndex, int itemId, double killsPerHour)
+	private void assertJewelLeads(int activityIndex, int itemId, double killsPerHour, int slots,
+		double... attempts)
 	{
+		double sumInverse = 0.0;
+		for (double k : attempts)
+		{
+			sumInverse += 1.0 / k;
+		}
 		RankedActivity r = find(activityIndex);
-		assertEquals(64.0 / killsPerHour, r.getTimeToNextSlotHours(), 1e-9);
+		assertEquals((1.0 / sumInverse) / killsPerHour, r.getTimeToNextSlotHours(), 1e-9);
 		assertEquals(itemId, r.getDisplayItem().getItemId());
-		assertEquals(1, r.getSlotsTotal());
+		assertEquals(slots, r.getSlotsTotal());
 	}
 
 	private RankedActivity find(int activityIndex)

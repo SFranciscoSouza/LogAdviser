@@ -3,7 +3,7 @@
     "index": 1,
     "name": "Killing abyssal sire (on task)",
     "completionsPerHrMain": 50.0,
-    "completionsPerHrIron": 45.0,
+    "completionsPerHrIron": 44.0,
     "extraTimeFirst": 0.0,
     "category": "combat"
   },
@@ -26,8 +26,8 @@
   {
     "index": 4,
     "name": "Killing araxxor (on task)",
-    "completionsPerHrMain": 45.0,
-    "completionsPerHrIron": 40.0,
+    "completionsPerHrMain": 40.0,
+    "completionsPerHrIron": 38.0,
     "extraTimeFirst": 0.0,
     "category": "combat"
   },
@@ -82,7 +82,7 @@
   {
     "index": 11,
     "name": "Killing commander zilyana",
-    "completionsPerHrMain": 58.0,
+    "completionsPerHrMain": 60.0,
     "completionsPerHrIron": 30.0,
     "extraTimeFirst": 0.0,
     "category": "combat"
@@ -114,24 +114,24 @@
   {
     "index": 15,
     "name": "Killing deranged archaeologist",
-    "completionsPerHrMain": 80.0,
-    "completionsPerHrIron": 80.0,
+    "completionsPerHrMain": 95.0,
+    "completionsPerHrIron": 95.0,
     "extraTimeFirst": 0.0,
     "category": "combat"
   },
   {
     "index": 16,
-    "name": "Delving to depth 10 (doom of mokhaiotl)",
-    "completionsPerHrMain": 3.5,
-    "completionsPerHrIron": 3.5,
+    "name": "Delving to depth 12 (doom of mokhaiotl)",
+    "completionsPerHrMain": 4.0,
+    "completionsPerHrIron": 3.6,
     "extraTimeFirst": 0.0,
     "category": "minigame"
   },
   {
     "index": 17,
     "name": "Killing duke sucellus",
-    "completionsPerHrMain": 41.0,
-    "completionsPerHrIron": 41.0,
+    "completionsPerHrMain": 39.0,
+    "completionsPerHrIron": 37.0,
     "extraTimeFirst": 0.0,
     "category": "combat"
   },
@@ -162,8 +162,8 @@
   {
     "index": 21,
     "name": "Opening reward chest (corrupted gauntlet)",
-    "completionsPerHrMain": 7.0,
-    "completionsPerHrIron": 7.0,
+    "completionsPerHrMain": 8.0,
+    "completionsPerHrIron": 8.0,
     "extraTimeFirst": 0.0,
     "category": "minigame"
   },
@@ -194,7 +194,7 @@
   {
     "index": 25,
     "name": "Harvesting hespori",
-    "completionsPerHrMain": 95.0,
+    "completionsPerHrMain": 60.0,
     "completionsPerHrIron": 50.0,
     "extraTimeFirst": 0.0,
     "category": "miscellaneous"
@@ -202,8 +202,8 @@
   {
     "index": 26,
     "name": "Killing the hueycoatl (1+2)",
-    "completionsPerHrMain": 11.0,
-    "completionsPerHrIron": 11.0,
+    "completionsPerHrMain": 9.0,
+    "completionsPerHrIron": 9.0,
     "extraTimeFirst": 0.0,
     "category": "combat"
   },
@@ -258,8 +258,8 @@
   {
     "index": 33,
     "name": "Killing the leviathan",
-    "completionsPerHrMain": 30.0,
-    "completionsPerHrIron": 25.0,
+    "completionsPerHrMain": 31.0,
+    "completionsPerHrIron": 27.0,
     "extraTimeFirst": 0.0,
     "category": "combat"
   },
@@ -289,16 +289,16 @@
   },
   {
     "index": 37,
-    "name": "Killing nex (6 person team)",
-    "completionsPerHrMain": 15.0,
-    "completionsPerHrIron": 14.0,
+    "name": "Killing nex (duo)",
+    "completionsPerHrMain": 13.0,
+    "completionsPerHrIron": 12.0,
     "extraTimeFirst": 0.0,
     "category": "combat"
   },
   {
     "index": 38,
     "name": "Killing the nightmare of ashihama (5 person team)",
-    "completionsPerHrMain": 11.0,
+    "completionsPerHrMain": 14.0,
     "completionsPerHrIron": 11.0,
     "extraTimeFirst": 0.0,
     "category": "minigame"
@@ -306,8 +306,8 @@
   {
     "index": 39,
     "name": "Killing phosani's nightmare",
-    "completionsPerHrMain": 8.0,
-    "completionsPerHrIron": 8.0,
+    "completionsPerHrMain": 9.6,
+    "completionsPerHrIron": 9.3,
     "extraTimeFirst": 0.0,
     "category": "minigame"
   },
@@ -322,31 +322,31 @@
   {
     "index": 41,
     "name": "Killing phantom muspah",
-    "completionsPerHrMain": 26.0,
-    "completionsPerHrIron": 25.0,
+    "completionsPerHrMain": 30.0,
+    "completionsPerHrIron": 27.0,
     "extraTimeFirst": 0.0,
     "category": "combat"
   },
   {
     "index": 42,
     "name": "Looting branda, the fire queen (royal titans)",
-    "completionsPerHrMain": 60.0,
-    "completionsPerHrIron": 60.0,
+    "completionsPerHrMain": 55.0,
+    "completionsPerHrIron": 55.0,
     "extraTimeFirst": 0.0,
     "category": "combat"
   },
   {
     "index": 43,
     "name": "Looting eldric, the ice king (royal titans)",
-    "completionsPerHrMain": 60.0,
-    "completionsPerHrIron": 60.0,
+    "completionsPerHrMain": 55.0,
+    "completionsPerHrIron": 55.0,
     "extraTimeFirst": 0.0,
     "category": "combat"
   },
   {
     "index": 44,
     "name": "Killing sarachnis",
-    "completionsPerHrMain": 80.0,
+    "completionsPerHrMain": 110.0,
     "completionsPerHrIron": 67.0,
     "extraTimeFirst": 0.0,
     "category": "combat"
@@ -362,7 +362,7 @@
   {
     "index": 46,
     "name": "Killing scurrius",
-    "completionsPerHrMain": 85.0,
+    "completionsPerHrMain": 70.0,
     "completionsPerHrIron": 60.0,
     "extraTimeFirst": 0.0,
     "category": "combat"
@@ -370,8 +370,8 @@
   {
     "index": 47,
     "name": "Killing shellbane gryphon (on task)",
-    "completionsPerHrMain": 100.0,
-    "completionsPerHrIron": 90.0,
+    "completionsPerHrMain": 95.0,
+    "completionsPerHrIron": 95.0,
     "extraTimeFirst": 0.0,
     "category": "combat"
   },
@@ -402,8 +402,8 @@
   {
     "index": 51,
     "name": "Killing vardorvis",
-    "completionsPerHrMain": 37.0,
-    "completionsPerHrIron": 33.0,
+    "completionsPerHrMain": 39.0,
+    "completionsPerHrIron": 37.0,
     "extraTimeFirst": 0.0,
     "category": "combat"
   },
@@ -434,7 +434,7 @@
   {
     "index": 55,
     "name": "Killing the whisperer",
-    "completionsPerHrMain": 21.0,
+    "completionsPerHrMain": 22.0,
     "completionsPerHrIron": 21.0,
     "extraTimeFirst": 0.0,
     "category": "combat"
@@ -450,8 +450,8 @@
   {
     "index": 57,
     "name": "Defeating yama (duo)",
-    "completionsPerHrMain": 20.0,
-    "completionsPerHrIron": 20.0,
+    "completionsPerHrMain": 18.0,
+    "completionsPerHrIron": 18.0,
     "extraTimeFirst": 0.0,
     "category": "combat"
   },
@@ -802,8 +802,8 @@
   {
     "index": 101,
     "name": "Collecting pearls while aerial fishing",
-    "completionsPerHrMain": 48.0,
-    "completionsPerHrIron": 48.0,
+    "completionsPerHrMain": 55.0,
+    "completionsPerHrIron": 55.0,
     "extraTimeFirst": 0.0,
     "category": "miscellaneous"
   },
@@ -1033,9 +1033,9 @@
   },
   {
     "index": 130,
-    "name": "Exploring sailing islands",
-    "completionsPerHrMain": 12.0,
-    "completionsPerHrIron": 12.0,
+    "name": "Sailing exploration",
+    "completionsPerHrMain": 1.0,
+    "completionsPerHrIron": 1.0,
     "extraTimeFirst": 0.0,
     "category": "minigame"
   },
@@ -1114,24 +1114,24 @@
   {
     "index": 140,
     "name": "Killing orcas (boat combat, on bounty task)",
-    "completionsPerHrMain": 90.0,
-    "completionsPerHrIron": 60.0,
+    "completionsPerHrMain": 120.0,
+    "completionsPerHrIron": 90.0,
     "extraTimeFirst": 0.0,
     "category": "combat"
   },
   {
     "index": 141,
     "name": "Killing albatross (boat combat)",
-    "completionsPerHrMain": 190.0,
-    "completionsPerHrIron": 140.0,
+    "completionsPerHrMain": 240.0,
+    "completionsPerHrIron": 180.0,
     "extraTimeFirst": 0.0,
     "category": "combat"
   },
   {
     "index": 142,
     "name": "Killing narwhal (boat combat, on bounty task)",
-    "completionsPerHrMain": 165.0,
-    "completionsPerHrIron": 110.0,
+    "completionsPerHrMain": 200.0,
+    "completionsPerHrIron": 140.0,
     "extraTimeFirst": 0.0,
     "category": "combat"
   },
@@ -1146,16 +1146,16 @@
   {
     "index": 144,
     "name": "Killing great white shark (boat combat, on bounty task)",
-    "completionsPerHrMain": 180.0,
-    "completionsPerHrIron": 120.0,
+    "completionsPerHrMain": 240.0,
+    "completionsPerHrIron": 180.0,
     "extraTimeFirst": 0.0,
     "category": "combat"
   },
   {
     "index": 145,
     "name": "Killing vampyre kraken (boat combat, on bounty task)",
-    "completionsPerHrMain": 100.0,
-    "completionsPerHrIron": 80.0,
+    "completionsPerHrMain": 135.0,
+    "completionsPerHrIron": 90.0,
     "extraTimeFirst": 0.0,
     "category": "combat"
   },
@@ -1322,8 +1322,8 @@
   {
     "index": 166,
     "name": "Killing cockatrice",
-    "completionsPerHrMain": 800.0,
-    "completionsPerHrIron": 800.0,
+    "completionsPerHrMain": 600.0,
+    "completionsPerHrIron": 600.0,
     "extraTimeFirst": 0.0,
     "category": "combat"
   },
@@ -1394,8 +1394,8 @@
   {
     "index": 175,
     "name": "Killing brine rats",
-    "completionsPerHrMain": 675.0,
-    "completionsPerHrIron": 675.0,
+    "completionsPerHrMain": 550.0,
+    "completionsPerHrIron": 550.0,
     "extraTimeFirst": 0.0,
     "category": "combat"
   },
@@ -1450,8 +1450,8 @@
   {
     "index": 182,
     "name": "Killing cave crawlers",
-    "completionsPerHrMain": 800.0,
-    "completionsPerHrIron": 800.0,
+    "completionsPerHrMain": 700.0,
+    "completionsPerHrIron": 700.0,
     "extraTimeFirst": 0.0,
     "category": "combat"
   },
@@ -1466,8 +1466,8 @@
   {
     "index": 184,
     "name": "Killing pyrefiends",
-    "completionsPerHrMain": 400.0,
-    "completionsPerHrIron": 400.0,
+    "completionsPerHrMain": 500.0,
+    "completionsPerHrIron": 500.0,
     "extraTimeFirst": 0.0,
     "category": "combat"
   },
@@ -1530,8 +1530,8 @@
   {
     "index": 192,
     "name": "Killing dark beasts",
-    "completionsPerHrMain": 190.0,
-    "completionsPerHrIron": 190.0,
+    "completionsPerHrMain": 150.0,
+    "completionsPerHrIron": 150.0,
     "extraTimeFirst": 0.0,
     "category": "combat"
   },
@@ -1570,8 +1570,8 @@
   {
     "index": 197,
     "name": "Killing sulphur lizards",
-    "completionsPerHrMain": 800.0,
-    "completionsPerHrIron": 800.0,
+    "completionsPerHrMain": 600.0,
+    "completionsPerHrIron": 600.0,
     "extraTimeFirst": 0.0,
     "category": "combat"
   },
@@ -1626,8 +1626,8 @@
   {
     "index": 204,
     "name": "Killing vyrewatch sentinels",
-    "completionsPerHrMain": 160.0,
-    "completionsPerHrIron": 160.0,
+    "completionsPerHrMain": 200.0,
+    "completionsPerHrIron": 200.0,
     "extraTimeFirst": 0.0,
     "category": "combat"
   },
@@ -1666,16 +1666,16 @@
   {
     "index": 209,
     "name": "Killing earthen naguas",
-    "completionsPerHrMain": 270.0,
-    "completionsPerHrIron": 270.0,
+    "completionsPerHrMain": 250.0,
+    "completionsPerHrIron": 250.0,
     "extraTimeFirst": 0.0,
     "category": "combat"
   },
   {
     "index": 210,
     "name": "Killing elder custodian stalkers",
-    "completionsPerHrMain": 400.0,
-    "completionsPerHrIron": 400.0,
+    "completionsPerHrMain": 300.0,
+    "completionsPerHrIron": 300.0,
     "extraTimeFirst": 0.0,
     "category": "combat"
   },
@@ -1977,7 +1977,7 @@
   },
   {
     "index": 248,
-    "name": "Killing armoured zombies (zemouregal)",
+    "name": "Killing armoured zombies (zemouregal's fort)",
     "completionsPerHrMain": 500.0,
     "completionsPerHrIron": 500.0,
     "extraTimeFirst": 0.0,
@@ -1986,8 +1986,8 @@
   {
     "index": 249,
     "name": "Opening the moon chest",
-    "completionsPerHrMain": 0.946463,
-    "completionsPerHrIron": 0.543956,
+    "completionsPerHrMain": 0.4,
+    "completionsPerHrIron": 0.3,
     "extraTimeFirst": 0.0,
     "category": "miscellaneous"
   },
@@ -2001,7 +2001,7 @@
   },
   {
     "index": 251,
-    "name": "Killing Brutus",
+    "name": "Killing brutus",
     "completionsPerHrMain": 250.0,
     "completionsPerHrIron": 250.0,
     "extraTimeFirst": 0.0,
@@ -2018,8 +2018,8 @@
   {
     "index": 253,
     "name": "Killing veiled kraken (boat combat, on bounty task)",
-    "completionsPerHrMain": 100.0,
-    "completionsPerHrIron": 80.0,
+    "completionsPerHrMain": 110.0,
+    "completionsPerHrIron": 75.0,
     "extraTimeFirst": 0.0,
     "category": "combat"
   },
@@ -2033,39 +2033,39 @@
   },
   {
     "index": 255,
-    "name": "Killing Maggot King",
-    "completionsPerHrMain": 27.0,
-    "completionsPerHrIron": 25.0,
+    "name": "Killing the maggot king",
+    "completionsPerHrMain": 33.0,
+    "completionsPerHrIron": 33.0,
     "extraTimeFirst": 0.0,
     "category": "combat"
   },
   {
     "index": 256,
-    "name": "Killing Venators (on task)",
-    "completionsPerHrMain": 90.0,
-    "completionsPerHrIron": 90.0,
+    "name": "Killing venators (on task)",
+    "completionsPerHrMain": 150.0,
+    "completionsPerHrIron": 150.0,
     "extraTimeFirst": 0.0,
     "category": "combat"
   },
   {
     "index": 257,
-    "name": "Golem crafting (Wyrmscraig)",
-    "completionsPerHrMain": 58.0,
-    "completionsPerHrIron": 58.0,
+    "name": "Crafting sunstone golems",
+    "completionsPerHrMain": 70.0,
+    "completionsPerHrIron": 70.0,
     "extraTimeFirst": 0.0,
     "category": "miscellaneous"
   },
   {
     "index": 258,
-    "name": "Hunting Wyrmscraig goats",
-    "completionsPerHrMain": 900.0,
-    "completionsPerHrIron": 900.0,
+    "name": "Hunting wyrmscraig goats",
+    "completionsPerHrMain": 960.0,
+    "completionsPerHrIron": 960.0,
     "extraTimeFirst": 0.0,
     "category": "miscellaneous"
   },
   {
     "index": 259,
-    "name": "Killing Mad Angel",
+    "name": "Killing the mad angel",
     "completionsPerHrMain": 60.0,
     "completionsPerHrIron": 60.0,
     "extraTimeFirst": 0.0,
@@ -2074,48 +2074,48 @@
   {
     "index": 260,
     "name": "Killing molanisks",
-    "completionsPerHrMain": 300.0,
-    "completionsPerHrIron": 300.0,
+    "completionsPerHrMain": 180.0,
+    "completionsPerHrIron": 180.0,
     "extraTimeFirst": 0.0,
     "category": "combat"
   },
   {
     "index": 261,
     "name": "Killing sea snake hatchlings",
-    "completionsPerHrMain": 560.0,
-    "completionsPerHrIron": 560.0,
+    "completionsPerHrMain": 300.0,
+    "completionsPerHrIron": 300.0,
     "extraTimeFirst": 0.0,
     "category": "combat"
   },
   {
     "index": 262,
     "name": "Killing killerwatts",
-    "completionsPerHrMain": 400.0,
-    "completionsPerHrIron": 400.0,
+    "completionsPerHrMain": 250.0,
+    "completionsPerHrIron": 250.0,
     "extraTimeFirst": 0.0,
     "category": "combat"
   },
   {
     "index": 263,
-    "name": "The Fractured Archive",
-    "completionsPerHrMain": 3.0,
-    "completionsPerHrIron": 3.0,
+    "name": "Fractured archive reward chest (trio)",
+    "completionsPerHrMain": 4.0,
+    "completionsPerHrIron": 4.0,
     "extraTimeFirst": 0.0,
     "category": "combat"
   },
   {
     "index": 264,
-    "name": "Mining ascension rocks",
-    "completionsPerHrMain": 720.0,
-    "completionsPerHrIron": 720.0,
+    "name": "Mining ascension shards",
+    "completionsPerHrMain": 120.0,
+    "completionsPerHrIron": 120.0,
     "extraTimeFirst": 0.0,
     "category": "miscellaneous"
   },
   {
     "index": 265,
-    "name": "Prison of Raeun",
-    "completionsPerHrMain": 32.73,
-    "completionsPerHrIron": 32.73,
+    "name": "Running laps of prison of ræun agility (graveyard, raeun)",
+    "completionsPerHrMain": 33.0,
+    "completionsPerHrIron": 33.0,
     "extraTimeFirst": 0.0,
     "category": "minigame"
   }
