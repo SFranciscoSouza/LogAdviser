@@ -19,7 +19,7 @@ import static org.junit.Assert.assertTrue;
  * A run takes 1:50, so 3600 / 110 = 32.73 runs per hour. Sunken treasure and Ghostly sail fabric
  * are guaranteed, so they sit in the independent bucket (one run each) rather than the combining
  * bucket, where two 1/1 items would claim two slots in half a run. The Fremennik graceful ornament
- * kit (~1/25) and sail fabric (~1/50) use placeholder rates until official ones are published.
+ * kit (1/36) and Fremennik sail fabric (1/200) use the official rates.
  */
 public class PrisonOfRaeunDataTest
 {
@@ -59,24 +59,24 @@ public class PrisonOfRaeunDataTest
 	}
 
 	@Test
-	public void kitAndSailFabricCombineToSixteenAndTwoThirdsRuns()
+	public void kitAndSailFabricCombineToAboutThirtyRuns()
 	{
 		engine.markObtained(SUNKEN_TREASURE);
 		engine.markObtained(GHOSTLY_SAIL_FABRIC);
-		// Placeholder rates: kit ~1/25, Fremennik sail fabric ~1/50. They share the combining
-		// bucket, so the next of the two is 1 / (1/25 + 1/50) = 16.67 runs away.
+		// Official rates: kit 1/36, Fremennik sail fabric 1/200. They share the combining
+		// bucket, so the next of the two is 1 / (1/36 + 1/200) = 1800/59 = 30.51 runs away.
 		RankedActivity r = find();
-		assertEquals((50.0 / 3.0) / RUNS_PER_HOUR, r.getTimeToNextSlotHours(), 1e-9);
+		assertEquals((1800.0 / 59.0) / RUNS_PER_HOUR, r.getTimeToNextSlotHours(), 1e-9);
 		assertEquals(FREMENNIK_GRACEFUL_KIT, r.getDisplayItem().getItemId());
 	}
 
 	@Test
-	public void lastSlotIsTheSailFabricAtOneInFifty()
+	public void lastSlotIsTheSailFabricAtOneInTwoHundred()
 	{
 		engine.markObtained(SUNKEN_TREASURE);
 		engine.markObtained(GHOSTLY_SAIL_FABRIC);
 		engine.markObtained(FREMENNIK_GRACEFUL_KIT);
-		assertEquals(50.0 / RUNS_PER_HOUR, find().getTimeToNextSlotHours(), 1e-9);
+		assertEquals(200.0 / RUNS_PER_HOUR, find().getTimeToNextSlotHours(), 1e-9);
 	}
 
 	@Test

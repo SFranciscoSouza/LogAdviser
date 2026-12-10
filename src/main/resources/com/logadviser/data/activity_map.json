@@ -25557,7 +25557,7 @@
     "requiresPrevious": false,
     "exact": false,
     "independent": false,
-    "dropRateAttempts": 25.0
+    "dropRateAttempts": 36.0
   },
   {
     "activityIndex": 265,
@@ -25567,6 +25567,6 @@
     "requiresPrevious": false,
     "exact": false,
     "independent": false,
-    "dropRateAttempts": 50.0
+    "dropRateAttempts": 200.0
   }
 ]
