@@ -1753,49 +1753,49 @@
   },
   {
     "index": 220,
-    "name": "Fishing giant krill (deep sea trawling)",
-    "completionsPerHrMain": 250.0,
-    "completionsPerHrIron": 250.0,
+    "name": "Fishing giant krill (fishing attempts, deep sea trawling)",
+    "completionsPerHrMain": 2000.0,
+    "completionsPerHrIron": 2000.0,
     "extraTimeFirst": 0.0,
     "category": "miscellaneous"
   },
   {
     "index": 221,
-    "name": "Fishing haddock (deep sea trawling)",
-    "completionsPerHrMain": 250.0,
-    "completionsPerHrIron": 250.0,
+    "name": "Fishing haddock (fishing attempts, deep sea trawling)",
+    "completionsPerHrMain": 2000.0,
+    "completionsPerHrIron": 2000.0,
     "extraTimeFirst": 0.0,
     "category": "miscellaneous"
   },
   {
     "index": 222,
-    "name": "Fishing yellowfin (deep sea trawling)",
-    "completionsPerHrMain": 250.0,
-    "completionsPerHrIron": 250.0,
+    "name": "Fishing yellowfin (fishing attempts, deep sea trawling)",
+    "completionsPerHrMain": 2000.0,
+    "completionsPerHrIron": 2000.0,
     "extraTimeFirst": 0.0,
     "category": "miscellaneous"
   },
   {
     "index": 223,
-    "name": "Fishing halibut (deep sea trawling)",
-    "completionsPerHrMain": 250.0,
-    "completionsPerHrIron": 250.0,
+    "name": "Fishing halibut (fishing attempts, deep sea trawling)",
+    "completionsPerHrMain": 2000.0,
+    "completionsPerHrIron": 2000.0,
     "extraTimeFirst": 0.0,
     "category": "miscellaneous"
   },
   {
     "index": 224,
-    "name": "Fishing bluefin (deep sea trawling)",
-    "completionsPerHrMain": 250.0,
-    "completionsPerHrIron": 250.0,
+    "name": "Fishing bluefin (fishing attempts, deep sea trawling)",
+    "completionsPerHrMain": 2000.0,
+    "completionsPerHrIron": 2000.0,
     "extraTimeFirst": 0.0,
     "category": "miscellaneous"
   },
   {
     "index": 225,
-    "name": "Fishing marlin (deep sea trawling)",
-    "completionsPerHrMain": 250.0,
-    "completionsPerHrIron": 250.0,
+    "name": "Fishing marlin (fishing attempts, deep sea trawling)",
+    "completionsPerHrMain": 2000.0,
+    "completionsPerHrIron": 2000.0,
     "extraTimeFirst": 0.0,
     "category": "miscellaneous"
   },

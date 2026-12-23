@@ -30,8 +30,8 @@ public class LogAdviserPluginTest
 		StaticData data = StaticDataLoader.loadAll(new Gson());
 		assert data.getActivities().size() == 265
 			: "expected 265 activities, got " + data.getActivities().size();
-		assert data.getActivityItems().size() == 2579
-			: "expected 2579 activity_map rows, got " + data.getActivityItems().size();
+		assert data.getActivityItems().size() == 2580
+			: "expected 2580 activity_map rows, got " + data.getActivityItems().size();
 		assert data.getSlots().size() == 1738
 			: "expected 1738 slot rows, got " + data.getSlots().size();
 		assert data.getF2pItemIds().size() == 101

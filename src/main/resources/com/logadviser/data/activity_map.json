@@ -16197,7 +16197,7 @@
     "requiresPrevious": false,
     "exact": false,
     "independent": false,
-    "dropRateAttempts": 1035.0
+    "dropRateAttempts": 2000.0
   },
   {
     "activityIndex": 87,
@@ -18145,9 +18145,9 @@
     "itemName": "Graceful top",
     "slotDifficulty": 4,
     "requiresPrevious": true,
-    "exact": false,
-    "independent": false,
-    "dropRateAttempts": 0.0
+    "exact": true,
+    "independent": true,
+    "dropRateAttempts": 1.0
   },
   {
     "activityIndex": 117,
@@ -18155,9 +18155,9 @@
     "itemName": "Graceful legs",
     "slotDifficulty": 4,
     "requiresPrevious": true,
-    "exact": false,
-    "independent": false,
-    "dropRateAttempts": 0.0
+    "exact": true,
+    "independent": true,
+    "dropRateAttempts": 1.0
   },
   {
     "activityIndex": 117,
@@ -18165,9 +18165,9 @@
     "itemName": "Graceful gloves",
     "slotDifficulty": 4,
     "requiresPrevious": true,
-    "exact": false,
-    "independent": false,
-    "dropRateAttempts": 0.0
+    "exact": true,
+    "independent": true,
+    "dropRateAttempts": 1.0
   },
   {
     "activityIndex": 117,
@@ -18175,9 +18175,9 @@
     "itemName": "Graceful boots",
     "slotDifficulty": 4,
     "requiresPrevious": true,
-    "exact": false,
-    "independent": false,
-    "dropRateAttempts": 0.0
+    "exact": true,
+    "independent": true,
+    "dropRateAttempts": 1.0
   },
   {
     "activityIndex": 117,
@@ -18185,9 +18185,19 @@
     "itemName": "Graceful cape",
     "slotDifficulty": 4,
     "requiresPrevious": true,
+    "exact": true,
+    "independent": true,
+    "dropRateAttempts": 1.0
+  },
+  {
+    "activityIndex": 117,
+    "itemId": 20659,
+    "itemName": "Giant Squirrel",
+    "slotDifficulty": 8,
+    "requiresPrevious": false,
     "exact": false,
     "independent": false,
-    "dropRateAttempts": 0.0
+    "dropRateAttempts": 69184.0
   },
   {
     "activityIndex": 118,
@@ -23977,7 +23987,7 @@
     "requiresPrevious": false,
     "exact": false,
     "independent": false,
-    "dropRateAttempts": 18000.0
+    "dropRateAttempts": 148637.4897
   },
   {
     "activityIndex": 220,
@@ -23987,7 +23997,7 @@
     "requiresPrevious": false,
     "exact": false,
     "independent": false,
-    "dropRateAttempts": 2000.0
+    "dropRateAttempts": 13783.59752
   },
   {
     "activityIndex": 221,
@@ -24007,7 +24017,7 @@
     "requiresPrevious": false,
     "exact": false,
     "independent": false,
-    "dropRateAttempts": 18000.0
+    "dropRateAttempts": 158870.256
   },
   {
     "activityIndex": 221,
@@ -24017,7 +24027,7 @@
     "requiresPrevious": false,
     "exact": false,
     "independent": false,
-    "dropRateAttempts": 2000.0
+    "dropRateAttempts": 14566.64239
   },
   {
     "activityIndex": 222,
@@ -24037,7 +24047,7 @@
     "requiresPrevious": false,
     "exact": false,
     "independent": false,
-    "dropRateAttempts": 18000.0
+    "dropRateAttempts": 164533.8208
   },
   {
     "activityIndex": 222,
@@ -24047,7 +24057,7 @@
     "requiresPrevious": false,
     "exact": false,
     "independent": false,
-    "dropRateAttempts": 4000.0
+    "dropRateAttempts": 29985.0075
   },
   {
     "activityIndex": 223,
@@ -24067,7 +24077,7 @@
     "requiresPrevious": false,
     "exact": false,
     "independent": false,
-    "dropRateAttempts": 18000.0
+    "dropRateAttempts": 177165.3543
   },
   {
     "activityIndex": 223,
@@ -24077,7 +24087,7 @@
     "requiresPrevious": false,
     "exact": false,
     "independent": false,
-    "dropRateAttempts": 4000.0
+    "dropRateAttempts": 31847.13376
   },
   {
     "activityIndex": 224,
@@ -24097,7 +24107,7 @@
     "requiresPrevious": false,
     "exact": false,
     "independent": false,
-    "dropRateAttempts": 18000.0
+    "dropRateAttempts": 191897.6546
   },
   {
     "activityIndex": 224,
@@ -24107,7 +24117,7 @@
     "requiresPrevious": false,
     "exact": false,
     "independent": false,
-    "dropRateAttempts": 6000.0
+    "dropRateAttempts": 50933.78608
   },
   {
     "activityIndex": 225,
@@ -24127,7 +24137,7 @@
     "requiresPrevious": false,
     "exact": false,
     "independent": false,
-    "dropRateAttempts": 18000.0
+    "dropRateAttempts": 219512.1951
   },
   {
     "activityIndex": 225,
@@ -24137,7 +24147,7 @@
     "requiresPrevious": false,
     "exact": false,
     "independent": false,
-    "dropRateAttempts": 6000.0
+    "dropRateAttempts": 56603.77358
   },
   {
     "activityIndex": 226,
