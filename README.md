@@ -7,6 +7,7 @@ Log Adviser ranks every remaining collection-log activity by **Time-To-Next-Slot
 ## Features
 
 - **Sidebar panel** listing your top upcoming activities, ranked by expected time to the next unique slot
+- **Search bar** filtering the recommendations as you type, by activity, boss, or item name
 - **Info box** in the top-left tray showing the current target activity at a glance
 - **Overlay box** rendered on the game viewport with the current target and ETA
 - **NPC highlight** — light-blue convex hull around any NPC that drops the current target slot

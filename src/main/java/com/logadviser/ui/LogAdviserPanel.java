@@ -61,6 +61,8 @@ import javax.swing.JViewport;
 import javax.swing.SwingConstants;
 import javax.swing.SwingUtilities;
 import javax.swing.Timer;
+import javax.swing.event.DocumentEvent;
+import javax.swing.event.DocumentListener;
 import javax.swing.event.PopupMenuEvent;
 import javax.swing.event.PopupMenuListener;
 import lombok.extern.slf4j.Slf4j;
@@ -68,6 +70,7 @@ import net.runelite.client.util.AsyncBufferedImage;
 import net.runelite.client.game.ItemManager;
 import net.runelite.client.ui.ColorScheme;
 import net.runelite.client.ui.PluginPanel;
+import net.runelite.client.ui.components.IconTextField;
 
 @Slf4j
 public class LogAdviserPanel extends PluginPanel
@@ -132,6 +135,13 @@ public class LogAdviserPanel extends PluginPanel
 	// True while a full sync is running — shown on the progress line so the feedback is
 	// visible even when the in-interface button is covered by the collection-log redraw.
 	private boolean syncing = false;
+	// Search bar above the current-target card. Narrows the card and the list only; the engine's
+	// ranking (and so the info box, overlay and NPC highlight) is unaffected.
+	private final IconTextField searchBar = new IconTextField();
+	// Normalized search text; empty when not searching.
+	private String searchQuery = "";
+	// Normalized activity, boss and item names per activity index, rebuilt with slotSnapshot.
+	private final Map<Integer, List<String>> searchTerms = new HashMap<>();
 	// Current target card
 	private final JLabel currentIcon = new JLabel();
 	private final JLabel currentItem = new JLabel("—");
@@ -216,6 +226,8 @@ public class LogAdviserPanel extends PluginPanel
 		top.add(buildHeader());
 		top.add(verticalGap(8));
 		top.add(buildFilterRow());
+		top.add(verticalGap(8));
+		top.add(buildSearchBar());
 		top.add(verticalGap(8));
 		top.add(buildCurrentCard());
 		top.add(verticalGap(8));
@@ -616,6 +628,72 @@ public class LogAdviserPanel extends PluginPanel
 		});
 	}
 
+	private IconTextField buildSearchBar()
+	{
+		searchBar.setIcon(IconTextField.Icon.SEARCH);
+		searchBar.setPreferredSize(new Dimension(PluginPanel.PANEL_WIDTH - 16, 30));
+		searchBar.setBackground(ColorScheme.DARKER_GRAY_COLOR);
+		searchBar.setHoverBackgroundColor(ColorScheme.DARK_GRAY_HOVER_COLOR);
+		searchBar.setToolTipText("Search by activity, boss or item name");
+		searchBar.getDocument().addDocumentListener(new DocumentListener()
+		{
+			@Override
+			public void insertUpdate(DocumentEvent e)
+			{
+				onSearchChanged();
+			}
+
+			@Override
+			public void removeUpdate(DocumentEvent e)
+			{
+				onSearchChanged();
+			}
+
+			@Override
+			public void changedUpdate(DocumentEvent e)
+			{
+				onSearchChanged();
+			}
+		});
+		return searchBar;
+	}
+
+	private void onSearchChanged()
+	{
+		String query = ActivitySearch.normalize(searchBar.getText());
+		if (query.equals(searchQuery))
+		{
+			return;
+		}
+		searchQuery = query;
+		// The rows are about to change under the pointer, so any open preview is stale.
+		hidePopup();
+		updateCurrentCard();
+		refreshListView();
+		listScroll.getVerticalScrollBar().setValue(0);
+	}
+
+	private boolean matchesSearch(RankedActivity r)
+	{
+		return ActivitySearch.matches(searchQuery,
+			searchTerms.getOrDefault(r.getActivity().getIndex(), Collections.emptyList()));
+	}
+
+	/** Every name an activity can be found by. Call after its slotSnapshot entry is built. */
+	private List<String> buildSearchTerms(RankedActivity r)
+	{
+		int idx = r.getActivity().getIndex();
+		List<String> terms = new ArrayList<>();
+		terms.add(ActivitySearch.normalize(r.getActivity().getName()));
+		terms.add(ActivitySearch.normalize(
+			ActivitySearch.bossName(staticData.npcInfoFor(idx).getHint())));
+		for (ActivityLogPopup.SlotEntry entry : slotSnapshot.get(idx))
+		{
+			terms.add(ActivitySearch.normalize(entry.getName()));
+		}
+		return terms;
+	}
+
 	private JPanel buildCurrentCard()
 	{
 		JPanel card = new JPanel(new BorderLayout(8, 4));
@@ -998,10 +1076,12 @@ public class LogAdviserPanel extends PluginPanel
 		// Snapshot each activity's log slots on the EDT so the hover preview never reads the
 		// engine off the client thread. Rebuilt every ranking change so it stays current.
 		slotSnapshot.clear();
+		searchTerms.clear();
 		for (RankedActivity r : ranking)
 		{
 			int idx = r.getActivity().getIndex();
 			slotSnapshot.put(idx, buildSlotEntries(idx));
+			searchTerms.put(idx, buildSearchTerms(r));
 		}
 		// Skipped activities are absent from the normal ranking but still hoverable in the
 		// skip-list view, so snapshot them too.
@@ -1009,13 +1089,28 @@ public class LogAdviserPanel extends PluginPanel
 		{
 			int idx = r.getActivity().getIndex();
 			slotSnapshot.computeIfAbsent(idx, this::buildSlotEntries);
+			searchTerms.computeIfAbsent(idx, k -> buildSearchTerms(r));
 		}
 
+		updateCurrentCard();
+		refreshListView();
+		updateCounts();
+	}
+
+	/** Points the current-target card at the best activity matching the search. Must run on the EDT. */
+	private void updateCurrentCard()
+	{
 		// The current-target card should never point at a locked activity — surface the
 		// first one the player can actually do.
 		RankedActivity top = null;
-		for (RankedActivity r : ranking)
+		boolean anyMatch = false;
+		for (RankedActivity r : lastRanking)
 		{
+			if (!matchesSearch(r))
+			{
+				continue;
+			}
+			anyMatch = true;
 			if (!r.isLocked())
 			{
 				top = r;
@@ -1026,16 +1121,22 @@ public class LogAdviserPanel extends PluginPanel
 		if (top == null)
 		{
 			currentTopRanked = null;
-			currentItem.setText(ranking.isEmpty()
-				? (petsOnlyView ? "All available pets collected" : "All filtered activities complete")
-				: "All available activities complete");
-			currentActivity.setText(ranking.isEmpty() ? " " : "(remaining activities are locked)");
+			if (!searchQuery.isEmpty())
+			{
+				currentItem.setText(anyMatch ? "Only locked matches" : "No matches");
+				currentActivity.setText(" ");
+			}
+			else
+			{
+				currentItem.setText(lastRanking.isEmpty()
+					? (petsOnlyView ? "All available pets collected" : "All filtered activities complete")
+					: "All available activities complete");
+				currentActivity.setText(lastRanking.isEmpty() ? " " : "(remaining activities are locked)");
+			}
 			currentHint.setText(" ");
 			currentTime.setText(" ");
 			currentIcon.setIcon(null);
 			skipButton.setEnabled(false);
-			refreshListView();
-			updateCounts();
 			return;
 		}
 
@@ -1050,13 +1151,11 @@ public class LogAdviserPanel extends PluginPanel
 			+ (petsOnlyView ? " to pet" : " to slot"));
 		setIconAsync(currentIcon, display != null ? display.getItemId() : 0);
 		skipButton.setEnabled(true);
-
-		refreshListView();
-		updateCounts();
 	}
 
 	/** Repopulates the list box for the active mode: the skipped activities when
-	 *  the skip list is toggled on, otherwise the normal ranking. Must run on the EDT. */
+	 *  the skip list is toggled on, otherwise the normal ranking. Either way only rows matching
+	 *  the search are listed. Must run on the EDT. */
 	private void refreshListView()
 	{
 		listModel.clear();
@@ -1064,7 +1163,10 @@ public class LogAdviserPanel extends PluginPanel
 		{
 			for (RankedActivity r : engine.getSkippedRanking())
 			{
-				listModel.addElement(r);
+				if (matchesSearch(r))
+				{
+					listModel.addElement(r);
+				}
 			}
 			registerIconRefresh();
 			forceListRelayout();
@@ -1082,6 +1184,11 @@ public class LogAdviserPanel extends PluginPanel
 		List<RankedActivity> lockedRows = new ArrayList<>();
 		for (RankedActivity r : lastRanking)
 		{
+			// Filter before the size cap so a search also reaches rows normally past it.
+			if (!matchesSearch(r))
+			{
+				continue;
+			}
 			if (r.isLocked())
 			{
 				if (lockedRows.size() < desired)
